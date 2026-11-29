@@ -16,7 +16,7 @@
 #
 # Do not change the original values of the variables.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Variables', sep='\n')
 
 a = 2
 b = 5.3
@@ -48,11 +48,11 @@ print('Addition: ', a+b, 'Subtraction: ', a-b, 'Multiplication: ', a*b, 'Divisio
 #
 # Do not change the original values of a and c.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Convert Values', sep='\n')
 
 Add = float(a) + int(c)
 
-print(Add)
+print('Result:', Add)
 
 # Task 3: Operators
 #
@@ -73,7 +73,7 @@ print(Add)
 #
 # Do not change the original values of x and y.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Operators', sep='\n')
 
 x = 10
 y = 3
@@ -104,7 +104,7 @@ print('Division: ', x / y, 'Division to an integer: ', x // y,
 # - first value — number of fully occupied buses;
 # - second value — number of remaining passengers.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Bus Station', sep='\n')
 
 num_tickets = 237
 bus_capacity = 48
@@ -139,7 +139,7 @@ print('Number of full buses:', num_bus, '\nRemaining passengers:', num_left_pass
 #
 # Bonus: if there are several consecutive digit sequences with the same maximum length, return the first one.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Strings', sep='\n')
 
 text = 'abcde12345xyz6789'
 
@@ -185,7 +185,7 @@ print('The longest sequence of numbers in the text:', long_sequ_numbers, sep='\n
 #
 # Bonus: make the function handle an empty string correctly.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Strings', sep='\n')
 
 some_text = 'aaabbccccddeee'
 
@@ -230,7 +230,7 @@ print('Result:', compress_text(some_text))
 #
 # Bonus: return all words with the maximum length as a list.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Longest Word', sep='\n')
 
 some_text = 'Python is a powerful programming language for developers'
 
@@ -273,7 +273,7 @@ print('Result:', longest_word(some_text))
 #
 # Bonus: return only groups containing two or more characters.
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Character Groups', sep='\n')
 
 text = 'aaabbccccdaa'
 
@@ -329,7 +329,7 @@ print('Result:', group_characters(text), sep='\n')
 # instead of False, return the index of the first word
 # that breaks the chain. Return True if the chain is valid.
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Word Chain', sep='\n')
 
 words = ['apple', 'ear', 'rat', 'tree', 'egg']
 
