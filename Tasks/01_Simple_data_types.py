@@ -50,9 +50,12 @@ print('Addition: ', a+b, 'Subtraction: ', a-b, 'Multiplication: ', a*b, 'Divisio
 
 print('-' * 10, 'Task 2: Convert Values', sep='\n')
 
-Add = float(a) + int(c)
+c = '5'
+a = 2
 
-print('Result:', Add)
+result = float(a) + int(c)
+
+print('Result:', result)
 
 # Task 3: Operators
 #
