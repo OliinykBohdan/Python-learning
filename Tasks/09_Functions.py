@@ -1095,3 +1095,88 @@ def odd_squares(numbers):
 
 
 print('Result:', odd_squares(numbers))
+
+# Task 29: Function Pipeline
+#
+# Description:
+# Create four functions:
+# add(a, b), subtract(a, b),
+# multiply(a, b), divide(a, b).
+#
+# Each function returns the result of its operation.
+#
+# Given an initial value and a list of operations:
+# start_value = 10
+# operations = [
+#     (add, 5),
+#     (divide, 0),
+#     (multiply, 2),
+#     (subtract, 3)
+# ]
+#
+# Write a function:
+# execute_pipeline(start_value, operations)
+#
+# Execute the functions in the given order.
+# The first argument is the current result,
+# and the second is the number from the tuple.
+#
+# If ZeroDivisionError occurs, skip the operation
+# without changing the current result.
+# Store the indexes of failed operations in a list.
+#
+# Do not use if/elif to select an operation.
+# Return (final_value, failed_indexes).
+#
+# Bonus: return a history of successful results
+# as the third value, including the initial value.
+#
+# Expected result with the bonus:
+# (27, [1], [10, 15, 30, 27])
+
+print('-' * 10, 'Task 29:', sep='\n')
+
+
+def add(a, b):
+    return a + b
+
+
+def subtract(a, b):
+    return a - b
+
+
+def multiply(a, b):
+    return a * b
+
+
+def divide(a, b):
+    return a / b
+
+
+start_value = 10
+
+operations = [
+    (add, 5),
+    (divide, 0),
+    (multiply, 2),
+    (subtract, 3)
+]
+
+
+def execute_pipeline(start_value, operations):
+    failed_indexes = []
+    history = [start_value]
+    result = start_value
+
+    for index, (operation_func, value) in enumerate(operations):
+        try:
+            result = operation_func(result, value)
+            history.append(result)
+
+        except ZeroDivisionError:
+            failed_indexes.append(index)
+
+    return result, failed_indexes, history
+
+
+print('Result:', execute_pipeline(start_value, operations))
