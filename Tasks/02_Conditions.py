@@ -73,11 +73,14 @@ else:
 # Task 4: Login Check
 #
 # Description:
-# The user enters a login name.
+# Ask the user to enter a login name.
 #
-# If the login is 'admin' → 'Welcome, administrator!'
-# If the login is 'guest' → 'Welcome, guest!'
-# Any other login → 'Unknown user'
+# Check the entered login:
+# - if the login is 'admin', print 'Welcome, administrator!';
+# - if the login is 'guest', print 'Welcome, guest!';
+# - otherwise, print 'Unknown user'.
+#
+# Use if, elif, and else to check the conditions.
 
 print('-' * 10, 'Task 4: Login Check', sep='\n')
 
@@ -93,9 +96,16 @@ else:
 # Task 5: Maximum of Three Numbers
 #
 # Description:
-# The user enters three numbers.
-# The program should print the largest number among them.
-# Use if, elif, else (do not use the max function).
+# Ask the user to enter three numbers.
+#
+# Compare the entered numbers
+# and determine the largest one.
+#
+# Use if, elif, and else to check the conditions.
+#
+# Do not use max().
+#
+# Print the largest number.
 
 print('-' * 10, 'Task 5: Maximum of Three Numbers', sep='\n')
 
@@ -172,12 +182,19 @@ print('Number of buses:', num_bus, '\nRemaining passengers:', num_left_passenger
 # Task 8: Name
 #
 # Description:
-# The user enters their first name and then their surname separately.
-# The program must be designed so that, if they enter everything correctly,
-# their first name and surname are combined into a single line (as a single new string) and displayed in the terminal.
-# However, if they make a mistake and enter both their first name and surname into the 'first name'
-# field of the form at the same time, the following message will be displayed:
-# 'Please fill in the form carefully!' and the program will terminate.
+# Ask the user to enter their first name.
+#
+# If the first name contains more than one word:
+# - print 'Please fill in the form carefully!';
+# - terminate the program.
+#
+# Otherwise, ask the user to enter their surname.
+#
+# Combine the first name and surname
+# into a new string, separated by a space.
+#
+# Store the result in a variable
+# and print the full name.
 
 print('-' * 10, 'Task 8: Name', sep='\n')
 
@@ -190,45 +207,37 @@ else:
     full_name = name + ' ' + surname
     print('Full name:', full_name)
 
-# Task 9: 'URL Normalisation'
+# Task 9: URL Normalisation
 #
 # Description:
-# You need to normalise a URL to its full format, including the https:// protocol and the www subdomain.
+# Given a string variable called url.
 #
-# Example:
-# youtube.com
-# became https://www.youtube.com
+# The URL can have one of three formats:
+# - 'https://www.example.com'
+# - 'www.example.com'
+# - 'example.com'
 #
-# Task clarification:
-# These are strings (str).
+# Normalise the URL by adding the missing
+# 'https://' protocol and 'www.' subdomain.
 #
-# The input (in this case, the variable url) may contain only
-# three possible cases (the domain is irrelevant):
-# A fully normalised URL:
-# 'https://www.example.com'
+# If the URL is already normalised,
+# leave it unchanged.
 #
-# Without specifying a transfer/encryption protocol:
-# 'www.example.com'
+# Conditions:
+# - do not use input();
+# - do not rename the url variable;
+# - do not handle URLs starting with 'http://';
+# - the domain name may vary.
 #
-# Just the domain without a protocol or the www subdomain:
-# 'example.com'
+# Store the normalised URL in the original url variable
+# and print the result.
 #
-# Do not attempt to account for the existence of the http protocol (without the “s”).
+# Test the program with all three input formats.
 #
-# Technical points:
-# - as the input function cannot be used here, use the url variable as the source of input data.
-# (Store strings containing addresses in it to test the code);
-# - after the code has been executed, the url variable should contain a string with a valid URL address.
+# Expected result:
+# https://www.example.com
 
-# There are three possible input options:
-# 'https://www.example.com'
-# 'www.example.com'
-# 'example.com'
-
-# The url variable (cannot be renamed).
-# To test different cases, change the values in the variable.
-
-print('-' * 10, 'Task 9: \'URL Normalisation\'', sep='\n')
+print('-' * 10, 'Task 9: URL Normalisation', sep='\n')
 
 url = 'example.com'
 
@@ -242,9 +251,14 @@ print('Correct URL:', url)
 # Task 10: String
 #
 # Description:
-# The user enters a string.
-# If the string begins with 'Py' or ends with 'on' print 'Looks like Python.'
-# Otherwise, print 'Does not look like Python.'
+# Ask the user to enter a string.
+#
+# Check the entered string:
+# - if it starts with 'Py' or ends with 'on',
+#   print 'Looks like Python.';
+# - otherwise, print 'Does not look like Python.'
+#
+# Use conditional statements to check the string.
 
 print('-' * 10, 'Task 10: String', sep='\n')
 
