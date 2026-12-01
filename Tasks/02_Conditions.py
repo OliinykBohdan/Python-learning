@@ -6,7 +6,7 @@
 # - prints 'The number is even' if the number is divisible by 2;
 # - prints 'The number is odd' if it is not divisible by 2.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Even or Odd Number', sep='\n')
 
 number = int(input('Enter a number: '))
 
@@ -27,7 +27,7 @@ else:
 # - less than 60 → 'Needs Improvement';
 # - if the number is not in 0–100 → 'Invalid score'.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Grade Based on Score', sep='\n')
 
 number = int(input('Enter a number: '))
 
@@ -55,7 +55,7 @@ else:
 #
 # Any other number → 'Invalid month number'
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Determine the Season', sep='\n')
 
 month = int(input('Enter a number month: '))
 
@@ -79,7 +79,7 @@ else:
 # If the login is 'guest' → 'Welcome, guest!'
 # Any other login → 'Unknown user'
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Login Check', sep='\n')
 
 login_name = input('Please enter your login name: ')
 
@@ -97,7 +97,7 @@ else:
 # The program should print the largest number among them.
 # Use if, elif, else (do not use the max function).
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Maximum of Three Numbers', sep='\n')
 
 number1 = int(input('Enter a number 1: '))
 number2 = int(input('Enter a number 2: '))
@@ -124,7 +124,7 @@ else:
 # What constitutes a valid result: the terminal must display the corresponding message:
 # child or teenager or adult or no such age exists AND SPECIFY THIS NUMBER.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Age group', sep='\n')
 
 age = int(input('Enter age: '))
 
@@ -154,7 +154,7 @@ else:
 #
 # If the passengers completely fill all buses, the number of empty seats should be 0.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Bus station.', sep='\n')
 
 num_tickets = 444
 bus_capacity = 30
@@ -179,7 +179,7 @@ print('Number of buses:', num_bus, '\nRemaining passengers:', num_left_passenger
 # field of the form at the same time, the following message will be displayed:
 # 'Please fill in the form carefully!' and the program will terminate.
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Name', sep='\n')
 
 name = input('Enter your name: ')
 surname  = input('Enter your surname: ')
@@ -228,7 +228,7 @@ else:
 # The url variable (cannot be renamed).
 # To test different cases, change the values in the variable.
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: \'URL Normalisation\'', sep='\n')
 
 url = 'example.com'
 
@@ -246,7 +246,7 @@ print('Correct URL:', url)
 # If the string begins with 'Py' or ends with 'on' print 'Looks like Python.'
 # Otherwise, print 'Does not look like Python.'
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: String', sep='\n')
 
 text = input('Enter string: ')
 
@@ -275,7 +275,7 @@ else:
 #
 # Otherwise, print an appropriate error message.
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: ATM Withdrawal', sep='\n')
 
 balance = 1200
 
@@ -340,7 +340,7 @@ while True:
 # after the game ends, print all incorrect letters
 # in alphabetical order without duplicates.
 
-print('-' * 10, 'Task 12:', sep='\n')
+print('-' * 10, 'Task 12: Guess the Word', sep='\n')
 
 secret_word = 'python'
 incorrect_letters = set()
