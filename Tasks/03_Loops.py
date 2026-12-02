@@ -504,3 +504,69 @@ def longest_word_streak(text):
 
 
 print('Result:', longest_word_streak(text))
+
+# Task 16: Document Search
+#
+# Description:
+# Given a dictionary of documents:
+# documents = {
+#     'doc1': 'Python is a programming language',
+#     'doc2': 'Java is a popular programming language',
+#     'doc3': 'Python is popular among developers',
+#     'doc4': 'Learning SQL and databases'
+# }
+#
+# search_query = 'python programming'
+#
+# Split the search query into individual words.
+#
+# For each document, count how many distinct
+# words from the search query it contains.
+#
+# Rules:
+# - ignore letter case;
+# - match whole words, not substrings;
+# - repeated words must not increase the score;
+# - skip documents with no matches.
+#
+# Create a list of tuples (document_id, score).
+# Sort it by score in descending order.
+# For equal scores, preserve the original document order.
+#
+# Expected result:
+# [('doc1', 2), ('doc2', 1), ('doc3', 1)]
+#
+# Bonus: print the matching percentage
+# for each matching document.
+#
+# Implement the program without defining custom functions.
+
+print('-' * 10, 'Task 16:', sep='\n')
+
+documents = {
+    'doc1': 'Python is a programming language',
+    'doc2': 'Java is a popular programming language',
+    'doc3': 'Python is popular among developers',
+    'doc4': 'Learning SQL and databases'
+}
+
+search_query = 'python programming'
+search_query_words = set(search_query.lower().split())
+
+counting_matches = []
+
+for document, description in documents.items():
+    description = description.lower().split()
+    coincidence_counter = 0
+
+    for word in search_query_words:
+        if word in description:
+            coincidence_counter += 1
+
+    if coincidence_counter > 0:
+        match_percentage = round(coincidence_counter * 100 / len(search_query_words), 2)
+        counting_matches.append((document, coincidence_counter, match_percentage))
+
+counting_matches.sort(key=lambda item: item[1], reverse=True)
+
+print('Result:', counting_matches)
