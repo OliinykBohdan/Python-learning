@@ -4,7 +4,7 @@
 # Print all numbers from 1 to 10
 # using a for loop.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Numbers from 1 to 10', sep='\n')
 
 for i in range(1, 11):
     print(i)
@@ -17,7 +17,7 @@ print('Result: done')
 # Print all even numbers from 1 to 20
 # using a for loop.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Even Numbers', sep='\n')
 
 for i in range(1, 21):
     if i % 2 == 0:
@@ -37,7 +37,7 @@ print('Result: done')
 #
 # Print the final sum.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Sum of Even Numbers', sep='\n')
 
 n = int(input('Enter a number: '))
 total = 0
@@ -55,7 +55,7 @@ print('Result: done')
 # Print all numbers from 10 to 1
 # in reverse order using a while loop.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Numbers from 10 to 1', sep='\n')
 
 number = 10
 
@@ -78,7 +78,7 @@ print('Result: done')
 # When the correct password is entered,
 # print 'Access granted'.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Password Check', sep='\n')
 
 passw = '1234'
 password = input('Enter your password: ')
@@ -101,7 +101,7 @@ print('Access granted')
 #
 # Print the final sum.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Sum Until Zero', sep='\n')
 
 total = 0
 num = int(input('Enter a number: '))
@@ -130,7 +130,7 @@ print('Sum of the entered numbers:', total)
 # Result:
 # Number of vowels: 5
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Count Vowels', sep='\n')
 
 word = input('Enter a word: ')
 vowels = 'aeiou'
@@ -166,7 +166,7 @@ print('Number of vowels:', number_vowels)
 # Result:
 # Hello World
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Remove Numbers', sep='\n')
 
 line = '1Hello 5 Hi775 415'
 clear_line = ''
@@ -199,7 +199,7 @@ print('Line:', line, '\nClear line:', clear_line)
 # Example result:
 # 'Replace_all_spaces_with_.'
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Replace Spaces', sep='\n')
 
 line = 'Replace all spaces with _.'
 new_line = ''
@@ -235,7 +235,7 @@ print(new_line, '\nResult: done')
 # Result:
 # '31317923621624242973232333'
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: Extract Numbers', sep='\n')
 
 line = 'ss31317923wrwiiu$62162%#&4242d97ddd32323ffddffh%%*@ds33'
 new_line = ''
@@ -273,7 +273,7 @@ print('Numbers in line:', new_line)
 # 20 21 22 23 24 25 26
 # 27 28 29 30 31
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: Calendar', sep='\n')
 
 month = (1, 2, 3, 4, 5, 6, 7,
          8, 9, 10, 11, 12, 13, 14,
@@ -331,7 +331,7 @@ while day_in_month < len(month):
 # Result:
 # Vowels: 3
 
-print('-' * 10, 'Task 12:', sep='\n')
+print('-' * 10, 'Task 12: Strings', sep='\n')
 
 VOWELS = ('a', 'e', 'i', 'o', 'u')
 text = input('Please enter a text: ')
@@ -364,7 +364,7 @@ print(f'There are {vowels_count} vowels in \'{text}\'.')
 # Bonus: also return the starting index of the longest streak:
 # (7, 4, 5)
 
-print('-' * 10, 'Task 13:', sep='\n')
+print('-' * 10, 'Task 13: Number Streak', sep='\n')
 
 some_numbers = [4, 4, 4, 2, 2, 7, 7, 7, 7, 3, 3, 5]
 
@@ -419,7 +419,7 @@ print('Result:', longest_streak(some_numbers))
 # - do not modify the original list;
 # - the list contains at least one number.
 
-print('-' * 10, 'Task 14:', sep='\n')
+print('-' * 10, 'Task 14: Compress Sequence', sep='\n')
 
 numbers = [1, 1, 1, 3, 3, 5, 2, 2, 2, 2, 7]
 
@@ -465,7 +465,7 @@ print('Result:', compress_sequence(numbers), sep='\n')
 #
 # Bonus: also return the number of words in the longest sequence.
 
-print('-' * 10, 'Task 15:', sep='\n')
+print('-' * 10, 'Task 15: Longest Word Streak', sep='\n')
 
 text = 'Python code is very easy to read and really fun to write'
 
@@ -541,7 +541,7 @@ print('Result:', longest_word_streak(text))
 #
 # Implement the program without defining custom functions.
 
-print('-' * 10, 'Task 16:', sep='\n')
+print('-' * 10, 'Task 16: Document Search', sep='\n')
 
 documents = {
     'doc1': 'Python is a programming language',
