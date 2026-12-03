@@ -164,7 +164,7 @@ print('Number of vowels:', number_vowels)
 # line = '1Hello 5 Hi775 415'
 #
 # Result:
-# Hello World
+# 'Hello  Hi '
 
 print('-' * 10, 'Task 8: Remove Numbers', sep='\n')
 
@@ -196,8 +196,8 @@ print('Line:', line, '\nClear line:', clear_line)
 # - build the new string character by character;
 # - keep all non-space characters unchanged.
 #
-# Example result:
-# 'Replace_all_spaces_with_.'
+# Result:
+# 'Replace_all_spaces_with__.'
 
 print('-' * 10, 'Task 9: Replace Spaces', sep='\n')
 
@@ -265,7 +265,7 @@ print('Numbers in line:', new_line)
 # The first row must contain the weekday names.
 # The dates must be aligned under the correct weekdays.
 #
-# Example format:
+# Result:
 # M T W T F S S
 #     1 2 3 4 5
 # 6 7 8 9 10 11 12
