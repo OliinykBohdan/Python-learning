@@ -9,7 +9,7 @@
 #
 # The number 5 must not be printed.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Stop at Number', sep='\n')
 
 for i in range(1, 11):
     if i == 5:
@@ -30,7 +30,7 @@ print('Result: done')
 #
 # All other numbers must be printed.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Skip Number', sep='\n')
 
 for i in range(1, 11):
     if i == 5:
@@ -54,7 +54,7 @@ print('Result: done')
 #
 # Only the first negative number must be printed.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: First Negative Number', sep='\n')
 
 numbers = [3, 7, 2, -5, 10, -1]
 
@@ -78,7 +78,7 @@ print('Result: done')
 #
 # Print only positive numbers.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Skip Negative Numbers', sep='\n')
 
 numbers = [3, -2, 5, -1, 7]
 
@@ -107,7 +107,7 @@ print('Result: done')
 # If all 3 attempts are used without success,
 # print 'Access denied'.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Password with Limit', sep='\n')
 
 attempts = 0
 password = '1234'
@@ -142,7 +142,7 @@ if attempts == 3:
 # - if the guess is correct, print 'You win!'
 #   and stop the loop.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Guess with Exit', sep='\n')
 
 secret = '7'
 
