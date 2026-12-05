@@ -6,7 +6,7 @@
 #
 # Print all elements of the list using a for loop.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Print All Elements', sep='\n')
 
 numbers = [1, 2, 3, 4, 5]
 
@@ -23,7 +23,7 @@ print('Result: done')
 #
 # Find the sum of all elements (without using sum()).
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Sum of List', sep='\n')
 
 numbers = [2, 4, 6, 8]
 total = 0
@@ -41,7 +41,7 @@ print('Sum of all elements:', total)
 #
 # Find the largest number (without using max()).
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Find Maximum', sep='\n')
 
 numbers = [10, 3, 7, 25, 1]
 largest_number = numbers[0]
@@ -60,7 +60,7 @@ print('The largest of the number:', largest_number)
 #
 # Create a new list with only even numbers.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Filter Even Numbers', sep='\n')
 
 numbers = [1, 2, 3, 4, 5, 6]
 numbers_even = []
@@ -79,7 +79,7 @@ print('Even numbers of the list:', numbers_even)
 #
 # Count how many times the number 2 appears.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Count Occurrences', sep='\n')
 
 numbers = [1, 2, 2, 3, 2, 4]
 number2 = 0
@@ -98,7 +98,7 @@ print('Number 2 appears of the list:', number2)
 #
 # Create a new list in reverse order without using reverse() and without slicing [::-1].
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Reverse List', sep='\n')
 
 numbers = [1, 2, 3, 4, 5]
 reversed_list = []
@@ -121,7 +121,7 @@ print('Reversed list:', reversed_list)
 #
 # hint: do NOT use set() directly
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Remove Duplicates (keep order)', sep='\n')
 
 numbers = [1, 2, 2, 3, 1, 4]
 numbers_1 = []
@@ -149,7 +149,7 @@ print('Numbers without duplicates:', numbers_1)
 # - sort();
 # - max() and remove().
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: \'Second Largest\'', sep='\n')
 
 numbers = [1, 2, 2, 3, 1, 4]
 
@@ -173,7 +173,7 @@ print('Second largest number:', second_largest)
 #
 # Print the reversed list.
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Reverse List', sep='\n')
 
 numbers = [1, 2, 3, 4, 5]
 reverse_numbers = numbers[::-1]
@@ -191,7 +191,7 @@ print('Reversed numbers:', reverse_numbers)
 # Result:
 # [20, 30, 40, 50]
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: Extract Middle Part', sep='\n')
 
 numbers_1 = [10, 20, 30, 40, 50, 60]
 numbers_2 = numbers_1[1:5]
@@ -214,7 +214,7 @@ print('Result:', numbers_2)
 # Print both the original prices
 # and the discounted prices.
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: Apply Discount', sep='\n')
 
 prices = [2332.25, 24.55, 96.94, 652.54]
 discount_prices = []
@@ -243,7 +243,7 @@ print('Prices:', prices, '\nDiscount prices:', discount_prices)
 #
 # Print the final list of converted prices....
 
-print('-' * 10, 'Task 12:', sep='\n')
+print('-' * 10, 'Task 12: List of Prices', sep='\n')
 
 scraped_prices = ['100,50', '5,80', '', '', '25,99', '', '17,50', '0,95', '99,00']
 normalized_price_list = []
@@ -281,7 +281,7 @@ print('Normalized price list:', normalized_price_list)
 # The longest bar must correspond
 # to the maximum subscriber value.
 
-print('-' * 10, 'Task 13:', sep='\n')
+print('-' * 10, 'Task 13: New Subscribers', sep='\n')
 
 subs = [30, 15, 1, 25, 5, 28]
 days = ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat')
@@ -318,7 +318,7 @@ while index < len(days):
 # Print the result in this format:
 # country_code: product_code product_code ...
 
-print('-' * 10, 'Task 14:', sep='\n')
+print('-' * 10, 'Task 14: Sorting Codes', sep='\n')
 
 country_codes = ['754', '690', '450']
 
@@ -357,7 +357,7 @@ print('Result: done')
 #
 # Print the final nested list.
 
-print('-' * 10, 'Task 15:', sep='\n')
+print('-' * 10, 'Task 15: Sorting Codes', sep='\n')
 
 country_codes = ['754', '690', '450']
 
@@ -402,7 +402,7 @@ print(categories, '\nResult: done')
 #
 # Print the final normalized_names list.
 
-print('-' * 10, 'Task 16:', sep='\n')
+print('-' * 10, 'Task 16: List of Countries', sep='\n')
 
 raw_names = ['peru', 'cANADA', 'australia', 'austria',
              'slovenia', 'slovakia', 'sweden', 'switzerland',
@@ -436,7 +436,7 @@ print(normalized_names, '\nResult: done')
 #
 # Print the final ips list.
 
-print('-' * 10, 'Task 17:', sep='\n')
+print('-' * 10, 'Task 17: IP Addresses', sep='\n')
 
 raw_data = [
     [' 192.168.0.1:8080', ' 10.0.0.5 :22', '172.16.0.3 : 443  '],
@@ -479,7 +479,7 @@ print(ips_list, '\nResult: done')
 # 'Python is awesome!!!'
 # should treat 'awesome!!!' as 'awesome'.
 
-print('-' * 10, 'Task 18:', sep='\n')
+print('-' * 10, 'Task 18: Longest Word', sep='\n')
 
 text = 'Python is a powerful programming language'
 text_list = text.split()
@@ -516,7 +516,7 @@ print(f'Longest word: {longest_word}\n'
 # Instead of strings, replace numbers with True (even)
 # and False (odd).
 
-print('-' * 10, 'Task 19:', sep='\n')
+print('-' * 10, 'Task 19: Lists', sep='\n')
 
 numbers = [4, 7, 2, 9, 1, 6, 8]
 numbers_text = []
@@ -548,7 +548,7 @@ print('Result:', numbers_text, numbers_bool, sep='\n')
 # For the given list, the result should be:
 # {2, 4, 7, 9}
 
-print('-' * 10, 'Task 20:', sep='\n')
+print('-' * 10, 'Task 20: Lists', sep='\n')
 
 numbers = [4, 7, 2, 9, 4, 7, 1, 9, 8, 2, 5]
 
@@ -585,7 +585,7 @@ print('Result:', find_duplicates(numbers))
 # - do not use set() to find duplicates;
 # - if there are no duplicates, return None.
 
-print('-' * 10, 'Task 21:', sep='\n')
+print('-' * 10, 'Task 21: First duplicate', sep='\n')
 
 list_numbers = [4, 7, 2, 4, 9, 7, 2, 8, 4, 9, 1]
 
@@ -630,7 +630,7 @@ print('First duplicate:', find_first_duplicate(list_numbers))
 #
 # Bonus: make the function work with any list of numbers.
 
-print('-' * 10, 'Task 22:', sep='\n')
+print('-' * 10, 'Task 22: Balanced Numbers', sep='\n')
 
 some_numbers = [4, 7, 2, 9, 4, 7, 2, 9, 5, 4]
 
@@ -676,7 +676,7 @@ print('Result:', find_balanced_numbers(some_numbers))
 #
 # Bonus: handle duplicates, for example [1, 2, 2, 3, 5], and decide how they should affect the sequences.
 
-print('-' * 10, 'Task 23:', sep='\n')
+print('-' * 10, 'Task 23: Consecutive Groups', sep='\n')
 
 numbers_list = [1, 2, 3, 7, 8, 10, 11, 12, 15]
 
@@ -730,7 +730,7 @@ print('Result:', find_sequences(numbers_list))
 # - if there are not enough free seats, reserve all available seats;
 # - if amount <= 0, do nothing.
 
-print('-' * 10, 'Task 24:', sep='\n')
+print('-' * 10, 'Task 24: Seat Reservation', sep='\n')
 
 all_seats = [
     'booked', 'free',
@@ -775,7 +775,7 @@ print('Number of booked seats:', reserve_seats(all_seats, 3))
 # - the list contains at least one number;
 # - the sequence continues only when the next number is greater than the previous one.
 
-print('-' * 10, 'Task 25:', sep='\n')
+print('-' * 10, 'Task 25: Rising Segment', sep='\n')
 
 numbers = [3, 5, 7, 2, 4, 6, 8, 1, 2]
 
@@ -826,7 +826,7 @@ print('Result:', longest_rising_segment(numbers))
 #
 # Bonus: also return the starting index of the longest segment.
 
-print('-' * 10, 'Task 26:', sep='\n')
+print('-' * 10, 'Task 26: Stable Segment', sep='\n')
 
 numbers = [10, 12, 11, 13, 18, 17, 16, 20, 21, 20]
 
@@ -883,7 +883,7 @@ print('Result:', longest_stable_segment(numbers))
 #
 # Bonus: also return the indices of both numbers.
 
-print('-' * 10, 'Task 27:', sep='\n')
+print('-' * 10, 'Task 27: Closest Pair', sep='\n')
 
 numbers = [12, 5, 19, 8, 14, 3, 10]
 
@@ -927,7 +927,7 @@ print('Result:', find_closest_pair(numbers))
 #
 # Bonus: also return the starting index of the segment.
 
-print('-' * 10, 'Task 28:', sep='\n')
+print('-' * 10, 'Task 28: Longest Alternating Segment', sep='\n')
 
 numbers = [4, 7, 3, 8, 5, 6, 9, 2, 10]
 
@@ -1021,7 +1021,7 @@ print('Result:', longest_alternating_segment(numbers))
 # Bonus:
 # also return the number of merge operations.
 
-print('-' * 10, 'Task 29:', sep='\n')
+print('-' * 10, 'Task 29: Merge Intervals', sep='\n')
 
 
 intervals = [(1, 4), (3, 7), (10, 12), (11, 15), (20, 22)]
@@ -1084,7 +1084,7 @@ print('Result:', merge_intervals(intervals))
 # also return the box count and total unused capacity:
 # ([[4, 2], [7, 1], [3, 5]], 3, 5)
 
-print('-' * 10, 'Task 30:', sep='\n')
+print('-' * 10, 'Task 30: Pack Boxes', sep='\n')
 
 weights = [4, 2, 7, 1, 3, 5]
 capacity = 8
@@ -1153,7 +1153,7 @@ print('Result:', pack_boxes(weights, capacity))
 # return the number of negative values
 # in the best column as the third value.
 
-print('-' * 10, 'Task 31:', sep='\n')
+print('-' * 10, 'Task 31: Column Statistics', sep='\n')
 
 matrix = [
     [3, 5, 2],
