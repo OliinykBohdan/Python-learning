@@ -10,7 +10,7 @@
 #
 # Use tuple indexing.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Access Elements', sep='\n')
 
 data = (10, 20, 30, 40)
 
@@ -27,7 +27,7 @@ print('The first/last elements:', data[0], data[3])
 #
 # Use len().
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Tuple Length', sep='\n')
 
 data = (5, 15, 25, 35, 45)
 
@@ -45,7 +45,7 @@ print('Length:', len(data))
 # Print each element
 # on a separate line.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Loop Through Tuple', sep='\n')
 
 data = ('a', 'b', 'c')
 
@@ -68,7 +68,7 @@ print('Result: done')
 # Store the result in a variable
 # and print it.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Count Element', sep='\n')
 
 data = (1, 2, 2, 3, 2, 4)
 
@@ -94,7 +94,7 @@ print('Number 2 appears:', number_2)
 # Store the result in a variable
 # and print it.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Find Maximum', sep='\n')
 
 data = (10, 5, 20, 3)
 
@@ -119,7 +119,7 @@ print('Largest number:', largest_number)
 #
 # Print the final list.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Tuple to List', sep='\n')
 
 data = (1, 2, 3, 4)
 
@@ -153,7 +153,7 @@ print('Converted list:', list1)
 # Print the value
 # of each variable.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Unpack Tuple', sep='\n')
 
 numbers = (10, 20, 30)
 a, b, c = numbers
@@ -175,7 +175,7 @@ print('a:', a,'b:',  b, 'c:', c)
 # Print the values
 # after the swap.
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Swap Values', sep='\n')
 
 a = 5
 b = 10
@@ -198,7 +198,7 @@ print('a:', a, 'b:', b)
 #
 # Print the resulting tuple.
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Slice Tuple', sep='\n')
 
 numbers_1 = (1, 2, 3, 4, 5, 6)
 number_2 = numbers_1[::2]
@@ -219,14 +219,12 @@ print('Result:', number_2)
 # Print each weekday together
 # with its corresponding temperature.
 #
-# Use zip() to combine the tuples.
-#
 # Output format:
 # Mon: 12 °C
 # Tue: 15 °C
 # ...
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: Average Daily Temperatures', sep='\n')
 
 temps = (12, 15, 14, 10, 9, 11, 13)
 week = ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')
@@ -256,7 +254,7 @@ while index < len(temps):
 # EUR | 220.00
 # ...
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: Exchange Rate', sep='\n')
 
 currencies = ('USD', 'EUR', 'GBP', 'JPY', 'CNY')
 rates = (193, 220, 215, 1.63, 15.8)
