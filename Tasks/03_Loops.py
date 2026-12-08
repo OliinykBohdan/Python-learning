@@ -570,3 +570,71 @@ for document, description in documents.items():
 counting_matches.sort(key=lambda item: item[1], reverse=True)
 
 print('Result:', counting_matches)
+
+# Task 17: Meeting Room Scheduler
+#
+# Description:
+# Given a dictionary of meeting rooms:
+# rooms = {'Room A': 4, 'Room B': 8, 'Room C': 12}
+#
+# Each value represents the room's maximum capacity.
+#
+# Given a list of meetings:
+# meetings = [
+#     ('Developers', 6),
+#     ('Managers', 3),
+#     ('Designers', 5),
+#     ('Clients', 10)
+# ]
+#
+# Each tuple contains a meeting name
+# and the number of participants.
+#
+# Assign meetings to rooms according to these rules:
+# - process meetings in their original order;
+# - select the smallest available room
+#   that can accommodate all participants;
+# - each room can host only one meeting;
+# - if no suitable room is available,
+#   add the meeting name to the rejected list.
+#
+# Create an assignments dictionary where the key
+# is the meeting name and the value is the room name.
+#
+# Print assignments and rejected.
+# Do not modify the original collections.
+#
+# Bonus:
+# calculate the total number of unused seats
+# across all rooms assigned to meetings.
+
+print('-' * 10, 'Task 17: Meeting Room Scheduler', sep='\n')
+
+rooms = {'Room A': 4, 'Room B': 8, 'Room C': 12}
+rooms_reserved = set()
+
+meetings = [
+    ('Developers', 6),
+    ('Managers', 3),
+    ('Designers', 5),
+    ('Clients', 10)
+]
+
+assignments = {}
+rejected = []
+remaining_spots = 0
+
+sorted_rooms = sorted(rooms.items(), key=lambda item: item[1])
+
+for stakeholders, quantity in meetings:
+    for room, capacity in sorted_rooms:
+        if capacity >= quantity and room not in rooms_reserved:
+            assignments[stakeholders] = room
+            remaining_spots += capacity - quantity
+            rooms_reserved.add(room)
+            break
+
+    if stakeholders not in assignments:
+        rejected.append(stakeholders)
+
+print('Result:\n', assignments, rejected, remaining_spots)
