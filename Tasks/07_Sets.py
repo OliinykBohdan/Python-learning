@@ -12,7 +12,7 @@
 # Store the result in a new variable
 # and print it.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Create Unique List', sep='\n')
 
 numbers = [1, 2, 2, 3, 4, 4, 5]
 numbers_set = set(numbers)
@@ -36,7 +36,7 @@ print('Result:', numbers)
 #
 # Print the final set.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Add Elements', sep='\n')
 
 nums = {1, 2, 3}
 
@@ -56,7 +56,7 @@ print('Result:', nums)
 #
 # Print the final set.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Remove Elements', sep='\n')
 
 nums = {1, 2, 3, 4, 5}
 nums.remove(3)
@@ -78,7 +78,7 @@ print('Result:', nums)
 # Store the result in a new variable
 # and print it.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Common Elements', sep='\n')
 
 set1 = {1, 2, 3, 4}
 set2 = {3, 4, 5, 6}
@@ -102,7 +102,7 @@ print('Result:', set3)
 # Store the result in a new variable
 # and print it.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Difference', sep='\n')
 
 set1 = {1, 2, 3, 4}
 set2 = {3, 4, 5, 6}
@@ -122,7 +122,7 @@ print('Result:', set3)
 # Print each element
 # on a separate line.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Loop Through Set', sep='\n')
 
 nums = {10, 20, 30}
 
@@ -147,7 +147,7 @@ print('Result: done')
 #
 # Print the final list.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Remove Duplicates Without set()', sep='\n')
 
 numbers = [1, 2, 2, 3, 4, 4, 5]
 unique_numbers = []
@@ -174,7 +174,7 @@ print('Result:', unique_numbers)
 # Store the result in a new variable
 # and print it.
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Common Elements', sep='\n')
 
 numbers_1 = [1, 2, 3, 4]
 numbers_2 = [3, 4, 5, 6]
@@ -199,7 +199,7 @@ print('Result:', common_elements)
 # Store the result in a new variable
 # and print it.
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Unique Values', sep='\n')
 
 numbers = [1, 2, 2, 3, 3, 3, 4]
 
@@ -229,7 +229,7 @@ print('Result:', unique_values)
 # Process all barcodes
 # and return the completed dictionary.
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: Product Barcodes by Country', sep='\n')
 
 country_codes = ['754', '690','450', '479']
 
@@ -283,7 +283,7 @@ print('Result:', run(products), sep='\n')
 # in a separate variable
 # and print them.
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: Movies', sep='\n')
 
 all_movies = ['Inception', 'The Matrix', 'Interstellar', 'Tenet', 'Avatar', 'Titanic', 'Gravity']
 
@@ -347,7 +347,7 @@ print('Result:', result, sep='\n')
 #
 # Bonus: add 'all_skills' — all unique skills from both teams.
 
-print('-' * 10, 'Task 12:', sep='\n')
+print('-' * 10, 'Task 12: Skill analysis', sep='\n')
 
 team_a = {
     'Ann': {'Python', 'SQL', 'Git'},
@@ -403,7 +403,7 @@ print('Result:', skill_analysis(team_a, team_b), sep='\n')
 #
 # Bonus: if the list contains only consecutive numbers with no gaps, return an empty set.
 
-print('-' * 10, 'Task 13:', sep='\n')
+print('-' * 10, 'Task 13: Missing Numbers', sep='\n')
 
 some_numbers = [1, 4, 2, 7, 4, 3, 8, 2, 10]
 
@@ -449,7 +449,7 @@ print('Result:', find_current_numbers(some_numbers))
 #
 # Use set operations. Do not check each skill manually with if.
 
-print('-' * 10, 'Task 14:', sep='\n')
+print('-' * 10, 'Task 14: Exclusive Skills', sep='\n')
 
 team_1 = {
     'John': {'Python', 'SQL', 'Git'},
@@ -514,7 +514,7 @@ print('Result:', exclusive_skills(team_1, team_2))
 # also return the total number of invalid actions.
 # For the example above, it is 2.
 
-print('-' * 10, 'Task 15:', sep='\n')
+print('-' * 10, 'Task 15: Login Sessions', sep='\n')
 
 actions = [
     ('Anna', 'login'),
@@ -585,7 +585,7 @@ print('Result:', process_sessions(actions))
 # For a tie, keep the product that appeared earlier in old_stock.
 # If changes is empty, return None.
 
-print('-' * 10, 'Task 16:', sep='\n')
+print('-' * 10, 'Task 16: Inventory Comparison', sep='\n')
 
 old_stock = {
     'apple': 10,
