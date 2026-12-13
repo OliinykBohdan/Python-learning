@@ -1180,3 +1180,71 @@ def execute_pipeline(start_value, operations):
 
 
 print('Result:', execute_pipeline(start_value, operations))
+
+# Task 30: Template Renderer
+#
+# Description:
+# Given a text template and a dictionary of values:
+# template = 'Hello, {name}! Your order {order_id} costs {price}.'
+#
+# data = {
+#     'name': 'Anna',
+#     'order_id': 'A105'
+# }
+#
+# Write a function:
+# render_template(template, data)
+#
+# Replace each {key} placeholder with its
+# corresponding value from the data dictionary.
+#
+# Rules:
+# - if the key exists, insert its value;
+# - if the key is missing, leave {key} unchanged;
+# - the same key may appear multiple times;
+# - preserve the rest of the text.
+#
+# Do not use format(), format_map(), or re.
+# All placeholders are valid and non-nested.
+# All dictionary values are strings.
+#
+# Expected result:
+# 'Hello, Anna! Your order A105 costs {price}.'
+#
+# Bonus:
+# return a list of missing keys as the second value,
+# without duplicates, in their original appearance order.
+
+print('-' * 10, 'Task 30: Template Renderer', sep='\n')
+
+template = 'Hello, {name}! Your order {order_id} costs {price}.'
+
+data = {
+    'name': 'Anna',
+    'order_id': 'A105'
+}
+
+
+def render_template(template, data):
+    missing_keys = []
+    position = 0
+
+    while position < len(template):
+        start = template.find('{')
+        end = template.find('}')
+        key = template[start + 1:end]
+
+        if key in data:
+            template = template[:start] + data[key] + template[end + 1:]
+            position = end
+        else:
+            if key not in missing_keys:
+                missing_keys.append(key)
+                position = end
+
+        position += 1
+
+    return template, missing_keys
+
+
+print('Result:', render_template(template, data), sep='\n')
