@@ -11,7 +11,7 @@
 # name
 # city
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Access Values', sep='\n')
 
 user = {
     'name': 'Alex',
@@ -34,7 +34,7 @@ print('city:', user['city'])
 # 'city': 'Kyiv'
 # Print the dictionary
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Add New Key', sep='\n')
 
 user = {
     'name': 'Alex',
@@ -55,7 +55,7 @@ print(user)
 #
 # Change the age to 26
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Update Value', sep='\n')
 
 user = {
     'name': 'Alex',
@@ -81,7 +81,7 @@ print(user)
 # age: 25
 # city: Kyiv
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Loop Through Dict', sep='\n')
 
 user = {
     'name': 'Alex',
@@ -104,7 +104,7 @@ for key, value in user.items():
 # if 'city' exists → print the value
 # if not → 'Key not found'
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Check Key', sep='\n')
 
 user = {
     'name': 'Alex',
@@ -126,7 +126,7 @@ print(city)
 # Expected result:
 # {'h': 1, 'e': 1, 'l': 2, 'o': 1}
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Count Characters', sep='\n')
 
 text = 'hello'
 text_dict = {}
@@ -139,7 +139,7 @@ for char in text:
 
 print(text_dict)
 
-# Task 7 (challenge): Find Max Value
+# Task 7: Find Max Value
 #
 # Description:
 # scores = {
@@ -155,7 +155,7 @@ print(text_dict)
 # John: 75
 # without using max()
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Find Max Value', sep='\n')
 
 scores = {
     'Alex': 50,
@@ -186,7 +186,7 @@ print(f'{max_name}: {max_score}')
 # if the product is new → add it
 # if the product already exists → add the quantity to the existing one
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Add with Accumulation', sep='\n')
 
 cart = {}
 while True:
@@ -216,7 +216,7 @@ while True:
 # a product
 # a quantity to remove
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Remove Partially', sep='\n')
 
 cart = {
     'apple': 5,
@@ -259,12 +259,12 @@ while True:
 # Result:
 # {1: 'a', 2: 'b', 3: 'c'}
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: Invert Dictionary', sep='\n')
 
 dictionaries_1 = {'a': 1, 'b': 2, 'c': 3}
 
 dictionaries_2 = {
-value: key
+    value: key
     for key, value in dictionaries_1.items()
 }
 
@@ -282,7 +282,7 @@ print(dictionaries_2)
 # Result:
 # {'apple': 2, 'banana': 2, 'orange': 1}
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: Count Frequency', sep='\n')
 
 fruits = ['apple', 'banana', 'apple', 'orange', 'banana']
 fruit_count = {}
@@ -293,7 +293,7 @@ for fruit in fruits:
 print(fruit_count)
 
 # Task 12: Student Scores
-# 
+#
 # Description:
 # Create a dictionary where:
 # - the key is the student's name;
@@ -319,7 +319,7 @@ print(fruit_count)
 #
 # Best student: Anna (95)
 
-print('-' * 10, 'Task 12:', sep='\n')
+print('-' * 10, 'Task 12: Student Scores', sep='\n')
 
 students_results = {
                     'John': 85,
@@ -356,7 +356,7 @@ print(f'\nBest student: {best_student} ({students_results[best_student]})')
 # Result:
 # Total items: 27
 
-print('-' * 10, 'Task 13:', sep='\n')
+print('-' * 10, 'Task 13: Inventory', sep='\n')
 
 inventory = {
     'Sword': 1,
@@ -374,7 +374,7 @@ for item, value in inventory.items():
 print(f'\nTotal items: {total_items}')
 
 # Task 14: Delivery countries
-# 
+#
 # Description:
 # There is a dictionary containing the countries available for delivery and the approximate delivery time,
 # in days, to the relevant country.
@@ -386,7 +386,7 @@ print(f'\nTotal items: {total_items}')
 # An example of the string, when viewed using repr:
 # 'Argentina\nBrazil\nCanada\nMexico\nUSA'
 
-print('-' * 10, 'Task 14:', sep='\n')
+print('-' * 10, 'Task 14: Delivery countries', sep='\n')
 
 delivery_countries = {'Argentina': 4, 'Brazil': 3,
                       'Canada': 2, 'Mexico': 2, 'USA': 1}
@@ -418,7 +418,7 @@ print('Result:', repr(view_delivery()))
 # An example of a string, as seen when printed using repr:
 # 'Argentina\nBrazil\nCanada\nMexico\nUSA'
 
-print('-' * 10, 'Task 15:', sep='\n')
+print('-' * 10, 'Task 15: Delivery countries 2', sep='\n')
 
 delivery_countries_2 = {'USA': 1, 'Canada': 2, 'Mexico': 2,
                       'Brazil': 3, 'Argentina': 4, 'Peru': None}
@@ -470,7 +470,7 @@ print('Result:', repr(view_delivery()))
 # - Do not use collections.Counter.
 # - Do not use dict.setdefault().
 
-print('-' * 10, 'Task 16:', sep='\n')
+print('-' * 10, 'Task 16: Dictionaries', sep='\n')
 
 purchases = [
     'apple',
@@ -520,7 +520,7 @@ print(f'Result: {purchases_dict}\n'
 # - Do not use count().
 # - Do not sort the dictionary.
 
-print('-' * 10, 'Task 17:', sep='\n')
+print('-' * 10, 'Task 17: Dictionaries + Strings', sep='\n')
 
 text = 'Python python Java PYTHON java C++ python'
 text_list = text.split()
@@ -577,7 +577,7 @@ print(f'Result:, {text_dict}\n'
 # Bonus:
 # Print the total quantity of items in each new dictionary.
 
-print('-' * 10, 'Task 18:', sep='\n')
+print('-' * 10, 'Task 18: Dictionaries', sep='\n')
 
 inventory = {
     'Sword': 1,
@@ -620,7 +620,7 @@ print(f'Low stock: {low_stock} | Total quantity: {total_quantity_low}\n'
 # The idea is that the key with the measurement time should remain, but with a value of None.
 # - Round correctly converted values to 2 decimal places.
 
-print('-' * 10, 'Task 19:', sep='\n')
+print('-' * 10, 'Task 19: Celsius - Fahrenheit', sep='\n')
 
 temps_celsius = {
     '06:00': -1.5,
@@ -668,14 +668,14 @@ def convert_temp_data(data) -> dict[str, float | None]:
 print('Temperature readings in degrees Fahrenheit:', convert_temp_data(temps_celsius), sep='\n')
 
 # Task 20: Number of words
-# 
+#
 # Description:
 # Create a class called WordCounter that takes a string of text.
 # Add a method called count that returns a dictionary where:
 # - the key is a word
 # - the value is the number of times it appears in the text
 
-print('-' * 10, 'Task 20:', sep='\n')
+print('-' * 10, 'Task 20: Number of words', sep='\n')
 
 
 class WordCounter:
@@ -707,7 +707,7 @@ print('Result:', counter.count())
 # Write a function that takes a string and returns a dictionary containing
 # the counts of vowels and consonants.
 
-print('-' * 10, 'Task 21:', sep='\n')
+print('-' * 10, 'Task 21: Dictionary of vowels and consonants', sep='\n')
 
 
 def vowels_and_consonants(text):
@@ -734,7 +734,7 @@ print('Result:', vowels_and_consonants('Text'))
 # Create a ShoppingCart class. The add(product, price) method adds an item.
 # The total() method returns the sum of all prices.
 
-print('-' * 10, 'Task 22:', sep='\n')
+print('-' * 10, 'Task 22: ShoppingCart.', sep='\n')
 
 
 class ShoppingCart:
@@ -770,7 +770,7 @@ print('\nTotal price:', user.total())
 # Create a ScoreTable class. The add(name, points) method adds points to a player.
 # The top_player() method returns the name of the player with the highest score.
 
-print('-' * 10, 'Task 23:', sep='\n')
+print('-' * 10, 'Task 23: Top player', sep='\n')
 
 
 class ScoreTable:
@@ -815,7 +815,7 @@ print('Top player:', game.top_player())
 #
 # Bonus: make the algorithm return None if there is no number that appears exactly once.
 
-print('-' * 10, 'Task 24:', sep='\n')
+print('-' * 10, 'Task 24: List + logic', sep='\n')
 
 numbers = [10, 3, 5, 10, 8, 3, 7, 5, 12, 8, 3]
 counts = {}
@@ -842,7 +842,7 @@ if not found:
 # 2) Find students who appear only in the second semester.
 # 3) Find students whose grades are the same across both semesters.
 
-print('-' * 10, 'Task 25:', sep='\n')
+print('-' * 10, 'Task 25: Student grades', sep='\n')
 
 sem1 = {'Ann': 85, 'Bob': 90, 'Kate': 75}
 sem2 = {'Bob': 88, 'Kate': 75, 'Mike': 92}
@@ -868,7 +868,7 @@ print('Students in both semesters:', stud_both_sem,
 # Write a function that takes a dictionary of product prices and returns the average price.
 # If the dictionary is empty, return 0.
 
-print('-' * 10, 'Task 26:', sep='\n')
+print('-' * 10, 'Task 26: Average price', sep='\n')
 
 
 def average_price(prices):
@@ -892,7 +892,7 @@ print('Average price:', average_price({}))
 # - the key is the first letter of the word;
 # - the value is the number of words starting with that letter.
 
-print('-' * 10, 'Task 27:', sep='\n')
+print('-' * 10, 'Task 27: First letter stats', sep='\n')
 
 
 def first_letter_stats(words):
@@ -916,7 +916,7 @@ print('First letter stats:', first_letter_stats(['Hello', 'Python']), sep='\n')
 # - 'letters' — the number of letters;
 # - 'others' — the number of other characters.
 
-print('-' * 10, 'Task 28:', sep='\n')
+print('-' * 10, 'Task 28: Number of characters', sep='\n')
 
 
 def char_stats(text):
@@ -942,7 +942,7 @@ print('Result:', char_stats('123 sd.'))
 # - the key is the word length;
 # - the value is a set of words of that length.
 
-print('-' * 10, 'Task 29:', sep='\n')
+print('-' * 10, 'Task 29: Word length', sep='\n')
 
 
 def group_by_length(words):
@@ -987,7 +987,7 @@ print('Result:', group_by_length(['1', '2', '33']))
 #     'expensive': {'mango'}
 # }
 
-print('-' * 10, 'Task 30:', sep='\n')
+print('-' * 10, 'Task 30: Dictionaries', sep='\n')
 
 products_dict = {
     'apple': 25,
@@ -1040,7 +1040,7 @@ print('Result:', price_groups(products_dict), sep='\n')
 #     'Mike': 87.0
 # }
 
-print('-' * 10, 'Task 31:', sep='\n')
+print('-' * 10, 'Task 31: Dictionaries', sep='\n')
 
 students_dict = {
     'Ann': [85, 90, 78],
@@ -1091,7 +1091,7 @@ print('Result:', student_averages(students_dict))
 #
 # Bonus: add a 'transactions_count' key containing the total number of transactions.
 
-print('-' * 10, 'Task 32:', sep='\n')
+print('-' * 10, 'Task 32: Transaction Summary', sep='\n')
 
 transactions = [
     ('deposit', 500),
@@ -1160,7 +1160,7 @@ print('Result:', transaction_summary(transactions), sep='\n')
 # do not use min();
 # calculate the average yourself using a loop.
 
-print('-' * 10, 'Task 33:', sep='\n')
+print('-' * 10, 'Task 33: Grade Statistics', sep='\n')
 
 students_dict = {
     'Ann': 85,
@@ -1219,7 +1219,7 @@ print('Result:', grade_statistics(students_dict), sep='\n')
 #
 # Bonus: also return the number of different words in the text.
 
-print('-' * 10, 'Task 34:', sep='\n')
+print('-' * 10, 'Task 34: Word Frequency', sep='\n')
 
 some_text = 'python code python java code python'
 
@@ -1282,7 +1282,7 @@ print('Result:', most_frequent_word(some_text))
 # also return the team with the most points.
 # For a tie, return the team that first appeared in matches.
 
-print('-' * 10, 'Task 35:', sep='\n')
+print('-' * 10, 'Task 35: Tournament Table', sep='\n')
 
 matches = [
     ('Lions', 'Tigers', 2, 1),
@@ -1347,7 +1347,7 @@ print('Result:', build_table(matches))
 # for example: {'a': 'red', 'b': 'blue'}.
 # If invalid, return False.
 
-print('-' * 10, 'Task 36:', sep='\n')
+print('-' * 10, 'Task 36: Pattern Match', sep='\n')
 
 pattern = 'abba'
 words = ['red', 'blue', 'blue', 'red']
@@ -1407,7 +1407,7 @@ print('Result:', match_pattern(pattern, words))
 # Bonus:
 # also return the number of ignored votes.
 
-print('-' * 10, 'Task 37:', sep='\n')
+print('-' * 10, 'Task 37: Voting Results', sep='\n')
 
 candidates = ['Anna', 'John', 'Kate']
 votes = [
@@ -1478,7 +1478,7 @@ print('Results:', process_votes(candidates, votes), sep='\n')
 # Bonus:
 # return the number of invalid entries as the third value.
 
-print('-' * 10, 'Task 38:', sep='\n')
+print('-' * 10, 'Task 38: Log Analyzer', sep='\n')
 
 logs = [
     'INFO:Anna:login',
@@ -1555,7 +1555,7 @@ print('Result:', analyze_logs(logs))
 #
 # If the list is empty, most_common_word must be None.
 
-print('-' * 10, 'Task 39:', sep='\n')
+print('-' * 10, 'Task 39: Word Index', sep='\n')
 
 words = ['cat', 'dog', 'cat', 'bird', 'dog', 'cat']
 
@@ -1616,7 +1616,7 @@ print('Result:', build_word_index(words), sep='\n')
 #
 # If messages is empty, the user must be None.
 
-print('-' * 10, 'Task 40:', sep='\n')
+print('-' * 10, 'Task 40: Group Messages', sep='\n')
 
 messages = [
     ('Anna', 'Hello'),
@@ -1687,7 +1687,7 @@ print('Result:\n', group_messages(messages))
 # as the third value.
 # For a tie, return the product that appeared earlier in stock.
 
-print('-' * 10, 'Task 41:', sep='\n')
+print('-' * 10, 'Task 41: Stock Updates', sep='\n')
 
 stock = {'apple': 10, 'banana': 5, 'milk': 8}
 
@@ -1748,7 +1748,7 @@ print('Result:', update_stock(stock, updates), sep='\n')
 # For a tie, keep the tag that appeared first.
 # If articles is empty, return ({}, None).
 
-print('-' * 10, 'Task 42:', sep='\n')
+print('-' * 10, 'Task 42: Tag Index', sep='\n')
 
 articles = [
     ('Python Basics', ['python', 'programming', 'python']),
@@ -1819,7 +1819,7 @@ print('Result:', build_tag_index(articles), sep='\n')
 # If orders is empty:
 # return ({}, None, 0).
 
-print('-' * 10, 'Task 43:', sep='\n')
+print('-' * 10, 'Task 43: Order Statistics', sep='\n')
 
 orders = [
     ('Anna', 120),
@@ -1889,7 +1889,7 @@ print('Result:', analyze_orders(orders), sep='\n')
 # For a tie, keep the domain that appeared first.
 # If there are no valid addresses, return None.
 
-print('-' * 10, 'Task 44:', sep='\n')
+print('-' * 10, 'Task 44: Email Domain Statistics', sep='\n')
 
 emails = [
     'anna@gmail.com',
