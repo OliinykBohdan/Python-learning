@@ -1930,3 +1930,64 @@ def analyze_emails(emails):
 
 
 print('Result:', analyze_emails(emails), sep='\n')
+
+# Task 92: Server Activity
+#
+# Description:
+# Given a list of user sessions:
+# sessions = [
+#     ('Anna', 9, 12),
+#     ('John', 10, 11),
+#     ('Kate', 11, 14),
+#     ('Alex', 13, 15),
+#     ('Bob', 11, 13)
+# ]
+#
+# Each tuple contains:
+# (username, login_time, logout_time).
+#
+# Create an activity dictionary where:
+# - the key is a login or logout time;
+# - the value is the number of online users
+#   after processing all events at that time.
+#
+# If login and logout occur at the same time,
+# process logout before login.
+#
+# Find the maximum number of simultaneous online users.
+# Implement the program without defining custom functions.
+#
+# Expected result:
+# activity = {9: 1, 10: 2, 11: 3, 12: 2, 13: 2, 14: 1, 15: 0}
+# max_online = 3
+#
+# Bonus: find the earliest time
+# when the maximum server activity was reached.
+
+print('-' * 10, 'Task 45: Server Activity', sep='\n')
+
+sessions = [
+    ('Anna', 9, 12),
+    ('John', 10, 11),
+    ('Kate', 11, 14),
+    ('Alex', 13, 15),
+    ('Bob', 11, 13)
+]
+
+activity = {}
+
+for name, time_in, time_out in sessions:
+    while time_in != time_out:
+        activity[time_in] = activity.get(time_in, 0) + 1
+        time_in += 1
+
+        if time_out not in activity:
+            activity[time_out] = 0
+
+activity = dict(sorted(activity.items()))
+
+max_online_time = max(activity, key=activity.get)
+max_online = activity[max_online_time]
+
+print('Result:', f'Online by hours: {activity}', f'Maximum online time: {max_online_time}',
+      f'Maximum online: {max_online}', sep='\n')
