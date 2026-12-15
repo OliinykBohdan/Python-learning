@@ -1931,7 +1931,7 @@ def analyze_emails(emails):
 
 print('Result:', analyze_emails(emails), sep='\n')
 
-# Task 92: Server Activity
+# Task 45: Server Activity
 #
 # Description:
 # Given a list of user sessions:
