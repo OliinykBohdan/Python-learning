@@ -7,7 +7,7 @@
 # Print:
 # 'Hello, <name>!'
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Simple Function', sep='\n')
 
 
 def name(x):
@@ -25,7 +25,7 @@ name('Bohdan')
 #
 # Print the result outside the function.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Return Sum', sep='\n')
 
 
 def sum_numbers(x, y):
@@ -44,7 +44,7 @@ print('Sum_numbers:', sum_numbers(10, 2))
 #
 # Use return, not print.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Even or Odd (Function)', sep='\n')
 
 
 def number(x):
@@ -66,7 +66,7 @@ print(number(11))
 #
 # Do NOT use max().
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Max of Three', sep='\n')
 
 
 def largest_number (x, y, z):
@@ -110,7 +110,7 @@ print('Largest number:', largest_number(10, 1700, 220))
 # Call the function
 # and print the result.
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Shopping Cart Total', sep='\n')
 
 cart = {
     'apple': 2,
@@ -143,7 +143,7 @@ print('Total price:', total_price(cart, price))
 # - wrong → ask again;
 # - after 3 attempts → return 'Access denied'.
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Password Check (Function + Loop)', sep='\n')
 
 
 def passwords ():
@@ -172,7 +172,7 @@ print(passwords())
 # - key → element;
 # - value → how many times it appears.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Count Elements (Function + Dict)', sep='\n')
 
 numbers = [1, 2, 2, 3, 1]
 
@@ -193,7 +193,7 @@ print('Result:', count_elements(numbers))
 # - takes a list and a number n;
 # - returns a new list with elements greater than n.
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Filter Greater Than (Function + List)', sep='\n')
 
 numbers = [1, 5, 8, 2, 10]
 n = 5
@@ -217,7 +217,7 @@ print('Result:', greater_than_n (numbers, n))
 # - an operator ('+', '-', '*', '/');
 # - returns the result.
 
-print('-' * 10, 'Task 9:', sep='\n')
+print('-' * 10, 'Task 9: Mini Calculator (Function + Logic)', sep='\n')
 
 
 def calculator(x, y, operation):
@@ -261,7 +261,7 @@ print('Result: done')
 #
 # Print the final temps_fahrenheit list.
 
-print('-' * 10, 'Task 10:', sep='\n')
+print('-' * 10, 'Task 10: Convert Temperature', sep='\n')
 
 
 def convert_temperature(temps_cel):
@@ -312,7 +312,7 @@ print(f'Celsius: {temps_celsius}',
 # filter_numbers(numbers, even_only=True)
 # -> [0, 4, 12, 88, 98]
 
-print('-' * 10, 'Task 11:', sep='\n')
+print('-' * 10, 'Task 11: Filter Numbers', sep='\n')
 
 
 def filter_numbers(nums, min_value=0, max_value=100, reverse=False, even_only=False):
@@ -365,7 +365,7 @@ print('Filtered list:', new_numbers)
 # Return True if the transformation was successful.
 # If the input list is empty, return False.
 
-print('-' * 10, 'Task 12:', sep='\n')
+print('-' * 10, 'Task 12: List Transformation', sep='\n')
 
 data = [33, 34, 32, 24, 22, 25, 26, 26, 27, 51, 53]
 
@@ -415,7 +415,7 @@ print('Result:', data)
 # If the history is empty:
 # No transactions found.
 
-print('-' * 10, 'Task 13:', sep='\n')
+print('-' * 10, 'Task 13: Transaction History', sep='\n')
 
 
 def show_history(history):
@@ -456,7 +456,7 @@ show_history([
 # max()
 # sum()
 
-print('-' * 10, 'Task 14:', sep='\n')
+print('-' * 10, 'Task 14: Statistics', sep='\n')
 
 
 def get_stats(list_numbers):
@@ -495,7 +495,7 @@ print('Result:', get_stats((10, 20, 30)))
 # If the function is called without positional arguments,
 # return None.
 
-print('-' * 10, 'Task 15:', sep='\n')
+print('-' * 10, 'Task 15: Average of Arguments 1', sep='\n')
 
 temps_celsius = [-1.5, 0.2, 2.8, 5.6, 8.4, 11.2, 14.7, 17.0, 18.3, 19.1, 19.4, 18.8, 17.0, 14.5, 11.2, 7.8, 4.0]
 
@@ -528,7 +528,7 @@ print('Average temperature value:', average_value(*temps_celsius))
 # so the function must process all contained values
 # and calculate one overall average.
 
-print('-' * 10, 'Task 16:', sep='\n')
+print('-' * 10, 'Task 16: Average of Arguments 2', sep='\n')
 
 temp_groups = [
     [12.4, 13.6, 15.1],
@@ -574,7 +574,7 @@ print('Average temperature value:', average_value(*temp_groups))
 # - the quantities of banknotes for each denomination are calculated according
 # to the principle of dispensing the largest possible denominations.
 
-print('-' * 10, 'Task 17:', sep='\n')
+print('-' * 10, 'Task 17: New ATM', sep='\n')
 
 cash = 350
 banknotes_in_atm = [100, 50, 20, 5, 1]
@@ -617,7 +617,7 @@ print('Result:', get_banknote_counts(cash, banknotes_in_atm))
 #
 # Return the calculated result.1
 
-print('-' * 10, 'Task 18:', sep='\n')
+print('-' * 10, 'Task 18: Analyze Text', sep='\n')
 
 
 def analyze_text(text, mode):
@@ -657,7 +657,7 @@ print('Number of letters a:', analyze_text('Alakazam', 'count'))
 # Add an optional argument inclusive=True.
 # If inclusive=False, the range should exclude the borders.
 
-print('-' * 10, 'Task 19:', sep='\n')
+print('-' * 10, 'Task 19: Number Range', sep='\n')
 
 
 def is_in_range(numb, min_value, max_value, inclusive=True):
@@ -691,7 +691,7 @@ print('Result:', number_in_range)
 # count_words('   Hello world   ') -> 2
 # count_words('') -> 0
 
-print('-' * 10, 'Task 20:', sep='\n')
+print('-' * 10, 'Task 20: Word Counter', sep='\n')
 
 
 def count_words_manual(text):
@@ -734,7 +734,7 @@ print('Number of words:', count_words_split('   Hello world   '))
 #
 # Do not use str.title().
 
-print('-' * 10, 'Task 21:', sep='\n')
+print('-' * 10, 'Task 21: Capitalize Sentence', sep='\n')
 
 
 def capitalize_sentence(text):
@@ -767,7 +767,7 @@ print('Result:', capitalize_sentence('pYtHon    IS   AwEsOmE'))
 # If the list is empty, return an empty list.
 # Do not use collections.deque or ready-made rotation methods.
 
-print('-' * 10, 'Task 22:', sep='\n')
+print('-' * 10, 'Task 22: Rotate List', sep='\n')
 
 
 def rotate_right(numbers):
@@ -814,7 +814,7 @@ print('Result:', rotate_right([1, 2, 3, 4, 5]))
 #
 # Do not use string multiplication (*).
 
-print('-' * 10, 'Task 23:', sep='\n')
+print('-' * 10, 'Task 23: Functions', sep='\n')
 
 
 def repeat_text(text, count):
@@ -849,7 +849,7 @@ print('Result:', repeat_text('Hi', 0))
 #
 # Bonus: also return the number of skipped operations.
 
-print('-' * 10, 'Task 24:', sep='\n')
+print('-' * 10, 'Task 24: Balance Changes', sep='\n')
 
 changes = [100, -30, -20, 50, -150, 70, -10]
 
@@ -902,7 +902,7 @@ print('Result:', balance_history(200, changes), sep='\n')
 # Example:
 # ({'Steel': 2, 'Nickel': -5, 'Copper': 3}, 2, 1)
 
-print('-' * 10, 'Task 25:', sep='\n')
+print('-' * 10, 'Task 25: Price Changes', sep='\n')
 
 products = ['Steel', 'Nickel', 'Titanium', 'Copper']
 old_prices = [10, 25, 40, 15]
@@ -968,7 +968,7 @@ print('Result:', compare_prices(products, old_prices, new_prices), sep='\n')
 # reached after any valid command as the third value.
 # Calculate distance as abs(x) + abs(y).
 
-print('-' * 10, 'Task 26:', sep='\n')
+print('-' * 10, 'Task 26: Command Navigator', sep='\n')
 
 commands = [
     'UP 3',
@@ -1048,7 +1048,7 @@ print('Result:', navigate(commands))
 # sort_by_length(words)
 # -> ['fig', 'kiwi', 'apple', 'banana']
 
-print('-' * 10, 'Task 27:', sep='\n')
+print('-' * 10, 'Task 27: Sort Strings by Length', sep='\n')
 
 words = ['banana', 'fig', 'apple', 'kiwi']
 
@@ -1084,7 +1084,7 @@ print('Result:', sort_by_length(words))
 #
 # Return the new list.
 
-print('-' * 10, 'Task 28:', sep='\n')
+print('-' * 10, 'Task 28: Squares of Odd Numbers', sep='\n')
 
 numbers = [1, 2, 3, 4, 5, 6, 7]
 
@@ -1134,7 +1134,7 @@ print('Result:', odd_squares(numbers))
 # Expected result with the bonus:
 # (27, [1], [10, 15, 30, 27])
 
-print('-' * 10, 'Task 29:', sep='\n')
+print('-' * 10, 'Task 29: Function Pipeline', sep='\n')
 
 
 def add(a, b):
