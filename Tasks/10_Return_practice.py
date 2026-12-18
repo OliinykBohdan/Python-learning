@@ -1,32 +1,19 @@
-# Task: Numbers
+# Task: Sum of Even Numbers
 #
 # Description:
-# Create 2 functions:
-# Function 1: get_even_numbers
-#
-# Create a function that:
-# - takes a list of numbers;
-# - returns a new list with only even numbers.
-#
-# Function 2: sum_list
-# Create a function that:
-# - takes a list;
-# - returns the sum of all elements.
-#
-# Main Goal
-#
-# Given:
+# Given a list of numbers:
 # numbers = [1, 2, 3, 4, 5, 6]
 #
-# You need to:
-# - get even numbers;
-# - pass them to the second function;
-# - print the result.
+# Create two functions:
+# - get_even_numbers(numbers) — returns a new list containing only even numbers;
+# - sum_list(numbers) — returns the sum of all elements in the list.
+#
+# Pass the result of the first function to the second function
+# and print the final result.
 #
 # Requirements:
-# - do NOT use print inside functions;
-# - use return;
-# - split logic into 2 functions.
+# - use two separate functions;
+# - use return instead of print() inside functions.
 #
 # Expected output:
 # 12
