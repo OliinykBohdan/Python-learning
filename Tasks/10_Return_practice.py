@@ -31,6 +31,8 @@
 # Expected output:
 # 12
 
+print('-' * 10, 'Task: Sum of Even Numbers', sep='\n')
+
 numbers_list = [1, 2, 3, 4, 5, 6]
 
 
@@ -53,4 +55,4 @@ def sum_numbers(numbers):
     return total
 
 
-print(sum_numbers(even_numbers(numbers_list)))
+print('Result:', sum_numbers(even_numbers(numbers_list)))
