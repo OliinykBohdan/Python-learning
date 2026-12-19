@@ -21,7 +21,7 @@
 # Hello world
 # Hello world
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Personal Message', sep='\n')
 
 
 def make_message(text):
@@ -56,7 +56,7 @@ hello()
 # add5(10) -> 15
 # add5(3)  -> 8
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Add Number', sep='\n')
 
 
 def add_n(n):
@@ -96,7 +96,7 @@ print(add5(3))
 # c() -> 4
 # c() -> 6
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Step Counter', sep='\n')
 
 
 def make_counter(step):
@@ -139,7 +139,7 @@ print(c())
 # account(50)  -> 150
 # account(-30) -> 120
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Bank Account', sep='\n')
 
 
 def bank_account(start_money):
@@ -180,7 +180,7 @@ print(account(-30))
 # counter() -> 2
 # counter() -> 3
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Counter', sep='\n')
 
 
 def create_counter():
@@ -220,7 +220,7 @@ print(count_1())
 # multiply_by_3(5)  -> 15
 # multiply_by_3(10) -> 30
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Custom Multiplier', sep='\n')
 
 
 def make_multiplier(n):
@@ -269,7 +269,7 @@ print(triple(5))
 #
 # Condition: each file name contains exactly one dot.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Unique File Names', sep='\n')
 
 existing_files = {'report.txt', 'report_1.txt', 'photo.jpg'}
 
