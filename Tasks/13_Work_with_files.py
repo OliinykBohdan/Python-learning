@@ -31,6 +31,7 @@ print('-' * 10, 'Task 1: Read File', sep='\n')
 
 with open(data_file, 'r') as file:
     data = file.read()
+
 print(data)
 
 # Task 2: Read Line by Line
@@ -91,6 +92,7 @@ with open(output_file, 'a') as file:
 
 with open(output_file, 'r') as file:
     portfolio = file.read()
+
     print(portfolio)
 
 # Task 5: Save User Input
@@ -116,6 +118,7 @@ print('-' * 10, 'Task 5: Save User Input', sep='\n')
 with open(notes_file, 'a') as file:
     while True:
         notes = input('Notes or exit: ')
+
         if notes == 'exit':
             break
         else:
@@ -143,9 +146,11 @@ print('-' * 10, 'Task 6: Count Lines', sep='\n')
 
 def count_lines(file_path):
     count = 0
+
     with open(file_path, 'r') as file:
         for line in file:
             count += 1
+
     return count
 
 
@@ -172,10 +177,11 @@ print('-' * 10, 'Task 7: Count Words', sep='\n')
 
 
 def count_words(filename):
-
     with open(filename, 'r') as file:
         text = file.read()
+
     words = text.split()
+
     return len(words)
 
 
