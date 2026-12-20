@@ -27,7 +27,7 @@ conf_file = os.path.join(FILES_DIR, 'conf.txt')
 # Make sure the file is properly closed
 # after reading.
 
-print ('-' * 10, 'Task 1:', sep = '\n')
+print ('-' * 10, 'Task 1: Read File', sep = '\n')
 
 with open(data_file, 'r') as file:
     data = file.read()
@@ -46,7 +46,7 @@ print(data)
 # Make sure the file is properly closed
 # after reading.
 
-print ('-' * 10, 'Task 2:', sep = '\n')
+print ('-' * 10, 'Task 2: Read Line by Line', sep = '\n')
 
 with open(data_file, 'r') as file:
     for line in file:
@@ -65,7 +65,7 @@ with open(data_file, 'r') as file:
 # Make sure the file is properly closed
 # after writing.
 
-print ('-' * 10, 'Task 3:', sep = '\n')
+print ('-' * 10, 'Task 3: Write to File', sep = '\n')
 
 with open(output_file, 'w') as file:
     file.write('Portfolio:\n' + 'Name Bohdan\n' + 'Age 30\n')
@@ -84,7 +84,7 @@ with open(output_file, 'w') as file:
 # Reopen the file in read mode
 # and print its updated contents.
 
-print('-' * 10, '\nTask 4:')
+print('-' * 10, '\nTask 4: Append to File')
 
 with open(output_file, 'a') as file:
     file.write('Hobby football\n')
@@ -111,7 +111,7 @@ with open(output_file, 'r') as file:
 # Make sure the file is properly closed
 # after writing.
 
-print('-' * 10, '\nTask 5:')
+print('-' * 10, '\nTask 5: Save User Input')
 
 with open(notes_file, 'a') as file:
     while True:
@@ -138,7 +138,7 @@ with open(notes_file, 'a') as file:
 #
 # If the file is empty, return 0.
 
-print('-' * 10, '\nTask 6:')
+print('-' * 10, '\nTask 6: Count Lines')
 
 
 def count_lines(file_path):
@@ -168,7 +168,7 @@ print('Number of lines:', count_lines(notes_file))
 #
 # If the file is empty, return 0.
 
-print('-' * 10, '\nTask 7:')
+print('-' * 10, '\nTask 7: Count Words')
 
 
 def count_words(filename):
@@ -204,7 +204,7 @@ print('Number of words:', count_words(notes_file))
 #     'API_KEY': 'example_api_key'
 # }
 
-print('-' * 10, '\nTask 8:')
+print('-' * 10, '\nTask 8: Read Configuration File')
 
 
 def read_config(path: str) -> dict:
@@ -242,7 +242,7 @@ print('Result:\n', read_config(conf_file))
 # - the path to each file is not needed;
 # - print only the total number of matching files.
 
-print('-' * 10, '\nTask 9:')
+print('-' * 10, '\nTask 9: Count README Files')
 
 path = '/'
 files_count = 0
