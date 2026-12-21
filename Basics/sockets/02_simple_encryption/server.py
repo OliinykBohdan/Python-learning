@@ -20,6 +20,7 @@ def secure_recv(key):
 
     return data
 
+
 key = get_key()
 data = secure_recv(key)
 
