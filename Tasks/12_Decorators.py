@@ -9,7 +9,7 @@
 # - call the function;
 # - print 'End' after.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Simple Decorator', sep='\n')
 
 
 def my_decorator(func):
@@ -32,7 +32,7 @@ my_function()
 # Modify the decorator so it works with any function:
 # use *args, **kwargs
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Decorator with Arguments', sep='\n')
 
 
 def sum_numbers(func):
@@ -57,7 +57,7 @@ numbers(2, 3)
 # - returns its result;
 # - prints 'Result is: <result>'.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Return Value', sep='\n')
 
 
 def decorator_result(func):
@@ -85,7 +85,7 @@ numbers(2, 5)
 # - if correct → call function;
 # - if wrong → print 'Access denied'.
 
-print('-' * 10, 'Task 4:', sep='\n')
+print('-' * 10, 'Task 4: Access Control', sep='\n')
 
 
 def check_password(func):
@@ -114,7 +114,7 @@ login()
 # Called 1 times
 # Called 2 times
 
-print('-' * 10, 'Task 5:', sep='\n')
+print('-' * 10, 'Task 5: Call Counter', sep='\n')
 
 
 def how_many(func):
@@ -143,7 +143,7 @@ hello()
 # It should:
 # call function n times
 
-print('-' * 10, 'Task 6:', sep='\n')
+print('-' * 10, 'Task 6: Repeat Function', sep='\n')
 
 
 def repeat(n):
@@ -168,7 +168,7 @@ function_n_times()
 # - prints function name;
 # - prints arguments.
 
-print('-' * 10, 'Task 7:', sep='\n')
+print('-' * 10, 'Task 7: Logger (mini real-life)', sep='\n')
 
 
 def function_name(func):
@@ -193,7 +193,7 @@ function_n_times(2, 3)
 # - measures execution time;
 # - prints it.
 
-print('-' * 10, 'Task 8:', sep='\n')
+print('-' * 10, 'Task 8: Timer', sep='\n')
 
 import time
 
