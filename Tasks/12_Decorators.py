@@ -17,6 +17,7 @@ def my_decorator(func):
         print('Start')
         func()
         print('End')
+
     return wrapper
 
 
@@ -40,6 +41,7 @@ def sum_numbers(func):
         print('Start')
         func(*args, **kwargs)
         print('End')
+
     return wrapper
 
 
@@ -64,7 +66,9 @@ def decorator_result(func):
     def wrapper(*args, **kwargs):
         result = func(*args, **kwargs)
         print(f'Result is: {result}')
+
         return result
+
     return wrapper
 
 
@@ -91,16 +95,19 @@ print('-' * 10, 'Task 4: Access Control', sep='\n')
 def check_password(func):
     def wrapper():
         password = input('Enter password: ')
+
         if password == '1111':
             return func ()
         else:
             print('Access denied')
+
     return wrapper
 
 
 @check_password
 def login():
     print('Secret data')
+
 
 login()
 
@@ -119,17 +126,21 @@ print('-' * 10, 'Task 5: Call Counter', sep='\n')
 
 def how_many(func):
     count = 0
+
     def wrapper():
         nonlocal count
         count += 1
         func ()
+
         print(f'Called {count} times')
+
     return wrapper
 
 
 @how_many
 def hello():
     print('Hi')
+
 
 hello()
 hello()
@@ -151,13 +162,16 @@ def repeat(n):
         def wrapper():
             for i in range(n):
                 func()
+
         return wrapper
+
     return decorator
 
 
 @repeat(3)
 def function_n_times():
     print('Hi')
+
 
 function_n_times()
 
@@ -175,7 +189,9 @@ def function_name(func):
     def wrapper(*args, **kwargs):
         print(f'Function: {func.__name__}')
         print(f'Args: {args}')
+
         return func(*args, **kwargs)
+
     return wrapper
 
 
@@ -203,8 +219,11 @@ def timer(func):
         start = time.time()
         result = func(*args, **kwargs)
         end = time.time()
+
         print(f'Elapsed time: {end - start}')
+
         return result
+
     return wrapper
 
 
