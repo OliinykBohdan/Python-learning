@@ -8,7 +8,7 @@
 # square root of 16
 # value of π
 
-print ('-' * 10, 'Task 1:', sep = '\n')
+print('-' * 10, 'Task 1: Import Module', sep='\n')
 
 import math
 
@@ -24,7 +24,7 @@ print('Value of π:', math.pi)
 # generate:
 # random number from 1 to 10
 
-print ('-' * 10, 'Task 2:', sep = '\n')
+print('-' * 10, 'Task 2: Import with Alias', sep='\n')
 
 import random as rnd
 
@@ -38,7 +38,7 @@ print('Random number:', rnd.randint(1, 10))
 # Task:
 # generate 5 random numbers (1–100)
 
-print ('-' * 10, 'Task 3:', sep = '\n')
+print('-' * 10, 'Task 3: Import Specific Function', sep='\n')
 
 from random import randint
 
@@ -63,7 +63,7 @@ print('Result: done')
 # - import this module;
 # - use both functions.
 
-print('-' * 10, 'Task 4:', sep = '\n')
+print('-' * 10, 'Task 4: Custom Module (Basic)', sep='\n')
 
 import my_math_module
 
@@ -80,7 +80,7 @@ print('Substraction:', my_math_module.sub(7, 5))
 # - import module;
 # - print PI.
 
-print('-' * 10, 'Task 5:', sep = '\n')
+print('-' * 10, 'Task 5: Custom Module with Variables', sep='\n')
 
 print('PI:', my_math_module.PI)
 
@@ -96,6 +96,6 @@ print('PI:', my_math_module.PI)
 # - then import it in another file;
 # - see difference.
 
-print('-' * 10, 'Task 6:', sep = '\n')
+print('-' * 10, 'Task 6: name Check', sep='\n')
 
 # When running directly it prints - Running directly but when importing it doesn't
