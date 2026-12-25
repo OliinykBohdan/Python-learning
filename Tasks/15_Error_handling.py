@@ -6,7 +6,7 @@
 # Raise a ValueError if the temperature is lower than absolute zero (-273.15°C).
 # The function should also reject boolean values.
 
-print('-' * 10, 'Task 1:', sep='\n')
+print('-' * 10, 'Task 1: Temperature Conversion', sep='\n')
 
 
 def convert_temperature(temp_celsius: int |float, /):
@@ -33,7 +33,7 @@ print('Temperature in degrees Fahrenheit:', convert_temperature(1))
 # - raise ZeroDivisionError if b == 0;
 # - return the division result if all conditions are valid.
 
-print('-' * 10, 'Task 2:', sep='\n')
+print('-' * 10, 'Task 2: Functions + error handling', sep='\n')
 
 
 def divide_numbers(a, b):
@@ -81,7 +81,7 @@ print('Result:', divide_numbers(121, 3))
 # return (result, error_count), where error_count is
 # the number of skipped invalid commands.
 
-print('-' * 10, 'Task 3:', sep='\n')
+print('-' * 10, 'Task 3: Command Calculator', sep='\n')
 
 value = 10
 commands = ['ADD 5', 'MUL 2', 'SUB 4', 'DIV 2']
