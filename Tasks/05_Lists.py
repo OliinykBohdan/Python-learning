@@ -1194,3 +1194,49 @@ def analyze_columns(matrix):
 
 
 print('Result:', analyze_columns(matrix))
+
+# Task 32: Move List Segment
+#
+# Description:
+# Given a list of elements:
+# items = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']
+#
+# start = 2
+# end = 4
+# position = 1
+#
+# Move a segment of the list to a new position.
+#
+# Requirements:
+# - start is the index of the first element of the segment;
+# - end is the index of the last element (inclusive);
+# - position is the index at which the segment should begin
+#   after removal and reinsertion;
+# - preserve the order of elements within the segment;
+# - preserve the relative order of the remaining elements.
+#
+# Expected output:
+# ['A', 'C', 'D', 'E', 'B', 'F', 'G', 'H']
+#
+# Restrictions:
+# - modify the original list;
+# - do not use custom functions or loops;
+# - assume all indices are valid.
+#
+# Bonus: complete the task without using
+# the insert(), append() or extend() methods.
+
+print('-' * 10, 'Task 32: Move List Segment', sep='\n')
+
+items = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']
+
+start = 2
+end = 4
+position = 1
+
+segment = items[start : end + 1]
+del items[start : end + 1]
+
+items[position:position] = segment
+
+print('Result:', items, sep='\n')
