@@ -264,3 +264,71 @@ index = 0
 while index < len(currencies):
     print(f'{currencies[index]} | {rates[index]}')
     index += 1
+
+# Task 12: Race Results
+#
+# Description:
+# Given a tuple containing race results:
+# racers = (
+#     ('Alex', 64, 61, 63),
+#     ('John', 60, 65, 62),
+#     ('Anna', 62, 62, 61),
+#     ('Mike', 59, 68, 64)
+# )
+#
+# The first element of each tuple is the participant's name.
+# The remaining elements represent lap times in seconds.
+#
+# Requirements:
+# - determine the winner based on the lowest total time;
+# - find the participant with the fastest individual lap;
+# - create a tuple of all participants in the format
+#   (name, total_time), sorted by total time in ascending order.
+#
+# Tuple unpacking is mandatory.
+# Do not define custom functions or use dictionaries.
+# In case of a tie, give priority to the participant
+# who appears first in the original tuple.
+#
+# Expected output:
+# Winner: ('Anna', 185)
+# Fastest lap: ('Mike', 59)
+# Ranking: (('Anna', 185), ('John', 187), ('Alex', 188), ('Mike', 191))
+#
+# Bonus: support any number of laps, provided that all
+# participants complete the same number of laps (at least one).
+
+print('-' * 10, 'Task 12: Race Results', sep='\n')
+
+racers = (
+    ('Alex', 64, 61, 63),
+    ('John', 60, 65, 62),
+    ('Anna', 62, 62, 61),
+    ('Mike', 59, 68, 64)
+)
+
+winner = None
+fastest_lap = None
+ranking = []
+
+for name, *lap_times in racers:
+    total_time = sum(lap_times)
+    best_lap_time = min(lap_times)
+    ranking.append((name, total_time))
+
+    if winner is None:
+        winner = (name, total_time)
+        fastest_lap = (name, best_lap_time)
+        continue
+
+    if fastest_lap[1] > best_lap_time:
+        fastest_lap = (name, best_lap_time)
+
+    if winner[1] > total_time:
+        winner = (name, total_time)
+
+ranking = tuple(sorted(ranking, key=lambda racer: racer[1]))
+
+print(f'Winner: {winner}\n'
+      f'Fastest lap: {fastest_lap}\n'
+      f'Ranking: {ranking}')
