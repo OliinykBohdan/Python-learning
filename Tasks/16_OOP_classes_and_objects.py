@@ -11,7 +11,7 @@ import math #import used in Task 12
 #
 # print both values
 
-print('-' * 10, 'Task 1:', sep = '\n')
+print('-' * 10, 'Task 1: Create Class Person', sep='\n')
 
 
 class Person:
@@ -34,7 +34,7 @@ print('Age:', p.age)
 # should print:
 # Hello, my name is <name>
 
-print('-' * 10, 'Task 2:', sep = '\n')
+print('-' * 10, 'Task 2: Method Inside Class', sep='\n')
 
 
 class Person:
@@ -60,7 +60,7 @@ p.greet()
 #
 # call method from Task 2
 
-print('-' * 10, 'Task 3:', sep = '\n')
+print('-' * 10, 'Task 3: Constructor (__init__)', sep='\n')
 
 
 class Person:
@@ -86,7 +86,7 @@ p2.greet()
 #
 # print updated age
 
-print('-' * 10, 'Task 4:', sep = '\n')
+print('-' * 10, 'Task 4: Update Attributes', sep='\n')
 
 
 class Person:
@@ -116,7 +116,7 @@ p.have_birthday()
 #
 # → returns price * quantity
 
-print('-' * 10, 'Task 5:', sep = '\n')
+print('-' * 10, 'Task 5: Shopping Cart Item', sep='\n')
 
 
 class Product:
@@ -142,7 +142,7 @@ print(f'Total price: {p.total_price()}')
 #
 # print total price for each
 
-print('-' * 10, 'Task 6:', sep = '\n')
+print('-' * 10, 'Task 6: Class with Multiple Objects', sep='\n')
 
 
 class Product:
@@ -182,7 +182,7 @@ for product in cart:
 #
 # print message if not enough money
 
-print('-' * 10, 'Task 7:', sep = '\n')
+print('-' * 10, 'Task 7: Bank Account (Mini Project)', sep='\n')
 
 
 class BankAccount:
@@ -223,7 +223,7 @@ user.show_balance()
 #
 # print total users
 
-print('-' * 10, 'Task 8:', sep = '\n')
+print('-' * 10, 'Task 8: Shared variable', sep='\n')
 
 
 class User:
@@ -262,7 +262,7 @@ print(User.user_count)
 # format:
 # Name: Bohdan, Age: 30
 
-print('-' * 10, 'Task 9:', sep = '\n')
+print('-' * 10, 'Task 9: __str__ Method', sep='\n')
 
 
 class Person:
@@ -297,7 +297,7 @@ print(p2)
 #
 # Return None if the protocol or path is missing.
 
-print('-' * 10, 'Task 10:', sep = '\n')
+print('-' * 10, 'Task 10: URL Parser', sep='\n')
 
 
 class URL:
@@ -356,7 +356,7 @@ print('Bread crumbs:',example_url_3.get_bread_crumbs())
 # Note:
 # The list should contain only URLs without a path.
 
-print('-' * 10, 'Task 11:', sep = '\n')
+print('-' * 10, 'Task 11: URL Objects (continuation of Task 10)', sep='\n')
 
 urls = ['https://www.udemy.com/python-full-course',
         'https://www.udemy.com',
@@ -397,7 +397,7 @@ print('Result: done')
 # When an instance is passed to the corresponding functions round,
 # math.ceil and math.floor, the rounded value of the rectangle’s area (area) must be returned.
 
-print('-' * 10, 'Task 12:', sep = '\n')
+print('-' * 10, 'Task 12: Area of a rectangle', sep='\n')
 
 
 class Rectangle:
@@ -438,7 +438,7 @@ print('Rounding an area down:', math.floor(rectangle))
 # the self.spam attribute is set to the corresponding value;
 # - and add __len__, which returns the length of the text.
 
-print('-' * 10, 'Task 13:', sep = '\n')
+print('-' * 10, 'Task 13: Does the text contain spam?', sep='\n')
 
 
 class Message:
@@ -473,7 +473,7 @@ print('Text length:', len(some_text))
 # - is at least 8 characters long;
 # - contains at least one digit.
 
-print('-' * 10, 'Task 14:', sep = '\n')
+print('-' * 10, 'Task 14: Password checker', sep='\n')
 
 
 class PasswordChecker:
@@ -528,7 +528,7 @@ print('Result:', passw.check())
 # Expected result:
 # {'Apple': 4, 'Banana': 4}
 
-print('-' * 10, 'Task 15:', sep = '\n')
+print('-' * 10, 'Task 15: OOP', sep='\n')
 
 
 class ShoppingCart:
@@ -593,7 +593,7 @@ print('Cart:', cart.show_cart(), sep='\n')
 #
 # Bonus: add a borrow_count attribute that tracks how many times the book has been borrowed.
 
-print('-' * 10, 'Task 16:', sep = '\n')
+print('-' * 10, 'Task 16: Library Book', sep='\n')
 
 
 class Book:
@@ -642,7 +642,7 @@ print(book.get_status())
 # Bonus: add a best_game(points) method and determine what additional
 # state the object needs to remember the best result.
 
-print('-' * 10, 'Task 17:', sep = '\n')
+print('-' * 10, 'Task 17: Player Score', sep='\n')
 
 
 class Player:
@@ -707,7 +707,7 @@ print(player_1.show_result())
 #
 # Bonus: add a total_used attribute that tracks the total amount of successfully consumed fuel.
 
-print('-' * 10, 'Task 18:', sep = '\n')
+print('-' * 10, 'Task 18: Fuel Tank', sep='\n')
 
 
 class FuelTank:
@@ -760,7 +760,7 @@ print(f'Current fuel level as a percentage: {tank.get_percentage()} %')
 #
 # Bonus: add a total_sold attribute that tracks the total number of successfully sold units.
 
-print('-' * 10, 'Task 19:', sep = '\n')
+print('-' * 10, 'Task 19: Inventory Item', sep='\n')
 
 
 class InventoryItem:
@@ -810,7 +810,7 @@ print('The total value of the remaining goods:', item.get_total_value())
 # Bonus: add a transaction_count attribute that tracks
 # the number of successful operations for each wallet.
 
-print('-' * 10, 'Task 20:', sep = '\n')
+print('-' * 10, 'Task 20: Shopping Wallet', sep='\n')
 
 
 class Wallet:
@@ -865,7 +865,7 @@ print(f'{wallet_2.name} balance: {wallet_2.balance}')
 #
 # Bonus: add a total_parked attribute that tracks the total number of successful parking operations.
 
-print('-' * 10, 'Task 21:', sep = '\n')
+print('-' * 10, 'Task 21: Parking Lot', sep='\n')
 
 
 class ParkingLot:
@@ -914,7 +914,7 @@ print('Free spaces:', parking.free_spaces())
 # Bonus: add a complete_multiple(amount) method that completes several lessons at once.
 # Ignore non-positive values and never allow completed_lessons to exceed total_lessons.
 
-print('-' * 10, 'Task 22:', sep = '\n')
+print('-' * 10, 'Task 22: Course Progress', sep='\n')
 
 
 class Course:
@@ -969,7 +969,7 @@ print(f'Completion percentage: {course.get_progress()}%')
 #
 # Bonus: add a total_used attribute that tracks the total amount of successfully used charge.
 
-print('-' * 10, 'Task 23:', sep = '\n')
+print('-' * 10, 'Task 23: Battery', sep='\n')
 
 
 class Battery:
@@ -1018,7 +1018,7 @@ print(f'Battery level: {battery.get_percentage()}%')
 # Bonus: add return_to_first_floor(), which returns the elevator to floor 1 and
 # correctly updates total_moves.
 
-print('-' * 10, 'Task 24:', sep = '\n')
+print('-' * 10, 'Task 24: Elevator', sep='\n')
 
 
 class Elevator:
@@ -1063,7 +1063,7 @@ print('Total floors covered:', elevator.total_moves)
 # Bonus: implement current_position() that returns the current position and total number
 # of songs as a tuple such as (2, 5). If there is no current song, return None.
 
-print('-' * 10, 'Task 25:', sep = '\n')
+print('-' * 10, 'Task 25: Playlist', sep='\n')
 
 
 class Playlist:
@@ -1161,7 +1161,7 @@ print('Song is playing right now:', playlist.next_song())
 # Bonus: implement buy_multiple(amount). The entire requested amount must be purchasable;
 # otherwise, nothing should change.
 
-print('-' * 10, 'Task 26:', sep = '\n')
+print('-' * 10, 'Task 26: Vending Machine', sep='\n')
 
 
 class VendingMachine:
@@ -1223,7 +1223,7 @@ print('Balance:', machine.balance)
 # Bonus: implement move_to_priority(order_id). It changes the specified order's
 # priority from False to True without changing its position in the orders list.
 
-print('-' * 10, 'Task 27:', sep = '\n')
+print('-' * 10, 'Task 27: Delivery Queue', sep='\n')
 
 
 class DeliveryQueue:
@@ -1282,7 +1282,7 @@ print('Orders in the queue:', queue.orders, sep='\n')
 #
 # Bonus: add get_history_size() that returns the number of available undo operations.
 
-print('-' * 10, 'Task 28:', sep = '\n')
+print('-' * 10, 'Task 28: Text Editor Undo', sep='\n')
 
 
 class TextEditor:
@@ -1368,7 +1368,7 @@ print('Text:', some_text.text)
 # It counts only questions processed with answer().
 # skip() must not increase answered_count.
 
-print('-' * 10, 'Task 29:', sep = '\n')
+print('-' * 10, 'Task 29: Quiz Session', sep='\n')
 
 
 class QuizSession:
@@ -1458,7 +1458,7 @@ print('(Correct answers, total questions):', quiz.get_result())
 # Increase it by 1 every time close() successfully changes
 # the ticket from 'in_progress' to 'closed'.
 
-print('-' * 10, 'Task 30:', sep = '\n')
+print('-' * 10, 'Task 30: Support Ticket', sep='\n')
 
 
 class SupportTicket:
@@ -1526,7 +1526,7 @@ print('Status:', ticket.get_status())
 # add cancel(), which changes any unfinished download
 # to 'cancelled'. A cancelled download cannot be changed.
 
-print('-' * 10, 'Task 31:', sep = '\n')
+print('-' * 10, 'Task 31: Download', sep='\n')
 
 
 class Download:
@@ -1602,7 +1602,7 @@ print('Status:', download.status)
 # add get_bid_count(), which returns the number
 # of different users who have placed a bid.
 
-print('-' * 10, 'Task 32:', sep = '\n')
+print('-' * 10, 'Task 32: Auction', sep='\n')
 
 
 class Auction:
@@ -1684,7 +1684,7 @@ print('Leader:', item.get_leader())
 # add moves_count that counts only
 # successful robot movements.
 
-print('-' * 10, 'Task 33:', sep = '\n')
+print('-' * 10, 'Task 33: Grid Robot', sep='\n')
 
 
 class GridRobot:
@@ -1760,7 +1760,7 @@ print('Current coordinates:', robot.get_position(),
 # get_participant(name) returns a new list of their sections.
 # Return None if the participant does not exist.
 
-print('-' * 10, 'Task 34:', sep = '\n')
+print('-' * 10, 'Task 34: Conference Registration', sep='\n')
 
 
 class Conference:
@@ -1846,7 +1846,7 @@ print('Available sections:', capacities.get_available_sections())
 # common_skills() returns a set of skills shared by all members.
 # Return an empty set if there are no members.
 
-print('-' * 10, 'Task 35:', sep = '\n')
+print('-' * 10, 'Task 35: Team Skills', sep='\n')
 
 
 class TeamSkills:
@@ -1941,7 +1941,7 @@ print(team.common_skills())
 # get_free_in_row(row) returns a list containing the numbers
 # of all available seats in the specified row.
 
-print('-' * 10, 'Task 36:', sep = '\n')
+print('-' * 10, 'Task 36: Cinema Seats', sep='\n')
 
 
 class CinemaHall:
@@ -2027,7 +2027,7 @@ print('Available seats in the row:', hall.get_free_in_row(2))
 # reset_block(pin) unlocks the lock only with the correct PIN
 # and resets failed_attempts to 0.
 
-print('-' * 10, 'Task 37:', sep = '\n')
+print('-' * 10, 'Task 37: Smart Lock', sep='\n')
 
 
 class SmartLock:
@@ -2109,7 +2109,7 @@ print('Status:', lock.enter_pin('2580'))
 # get_favorite() returns the highest-rated movie.
 # For equal ratings, return the movie added earlier.
 
-print('-' * 10, 'Task 38:', sep = '\n')
+print('-' * 10, 'Task 38: Movie Watchlist', sep='\n')
 
 
 class MovieWatchlist:
