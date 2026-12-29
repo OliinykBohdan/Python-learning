@@ -1248,3 +1248,61 @@ def render_template(template, data):
 
 
 print('Result:', render_template(template, data), sep='\n')
+
+# Task 31: Apply Until
+#
+# Description:
+# Create a function:
+# apply_until(value, operation, condition, max_steps=10)
+#
+# Parameters:
+# - value — the initial number;
+# - operation — a function that transforms a number and returns the result;
+# - condition — a function that accepts a number and returns True or False;
+# - max_steps — the maximum number of operation calls.
+#
+# Repeatedly apply operation to the current value until
+# condition returns True or max_steps is reached.
+#
+# Return a tuple containing:
+# (final_value, steps_count, condition_met).
+#
+# If the initial value already satisfies the condition,
+# no operations should be performed.
+#
+# Create two additional functions:
+# - double(number) — doubles the number;
+# - is_large(number) — checks whether the number is >= 100.
+#
+# Examples:
+# apply_until(3, double, is_large)     -> (192, 6, True)
+
+print('-' * 10, 'Task 31: Apply Until', sep='\n')
+
+
+def double(number):
+    return number * 2
+
+
+def is_large(number):
+    return number >= 100
+
+
+def apply_until(value, operation, condition, max_steps=10):
+    steps_count = 0
+    final_value = value
+
+    if condition(final_value):
+        return final_value, steps_count, True
+
+    while steps_count < max_steps:
+        steps_count += 1
+        final_value = operation(final_value)
+
+        if condition(final_value):
+            return final_value, steps_count, True
+
+    return final_value, steps_count, False
+
+
+print('Result:', apply_until(3, double, is_large))
