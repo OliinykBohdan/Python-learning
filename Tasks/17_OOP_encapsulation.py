@@ -7,7 +7,7 @@
 # - add attribute __password (private);
 # - try to print it outside class → there must be an error.
 
-print('-' * 10, 'Task 1:', sep = '\n')
+print('-' * 10, 'Task 1: Private Attribute', sep='\n')
 
 
 class User:
@@ -34,7 +34,7 @@ except AttributeError:
 # - return password;
 # - print this using the method.
 
-print('-' * 10, 'Task 2:', sep = '\n')
+print('-' * 10, 'Task 2: Getter Method', sep='\n')
 
 
 class User:
@@ -58,7 +58,7 @@ print('You password:', user2.get_password())
 # - if length < 6 → print error;
 # - else → update password.
 
-print('-' * 10, 'Task 3:', sep = '\n')
+print('-' * 10, 'Task 3: Setter Method (Validation)', sep='\n')
 
 
 class User:
@@ -93,7 +93,7 @@ print('You password:', user2.get_password())
 # - add _age;
 # - print it outside class, understand difference _ vs __.
 
-print('-' * 10, 'Task 4:', sep = '\n')
+print('-' * 10, 'Task 4: Protected Attribute', sep='\n')
 
 
 class Person:
@@ -124,7 +124,7 @@ print('''
 # - cannot change the balance directly;
 # - cannot withdraw more than there is.
 
-print('-' * 10, 'Task 5:', sep = '\n')
+print('-' * 10, 'Task 5: Hide Balance (Bank Account)', sep='\n')
 
 
 class BankAccount:
@@ -167,7 +167,7 @@ print('You balance:', User2.get_balance())
 # - private __brand;
 # - only getter (without setter).
 
-print('-' * 10, 'Task 6:', sep = '\n')
+print('-' * 10, 'Task 6: Read-Only Property', sep='\n')
 
 
 class Car:
@@ -195,7 +195,7 @@ print('Brand:', c.get_brand())
 # - getter:
 # return grade.
 
-print('-' * 10, 'Task 7:', sep = '\n')
+print('-' * 10, 'Task 7: Simple Encapsulation Practice', sep='\n')
 
 
 class Student:
@@ -238,7 +238,7 @@ print('Grade:', st.get_grade())
 # - set name;
 # - print name.
 
-print('-' * 10, 'Task 8:', sep = '\n')
+print('-' * 10, 'Task 8: Simple @property', sep='\n')
 
 
 class User:
@@ -268,7 +268,7 @@ n = User('')
 # - has a celsius property;
 # - does not allow values below -273.15 (absolute zero).
 
-print('-' * 10, 'Task 9:', sep = '\n')
+print('-' * 10, 'Task 9: Temperature', sep='\n')
 
 
 class Temperature:
@@ -297,7 +297,7 @@ t = Temperature(-293.15)
 # - has an email address;
 # - does not allow an email address to be set without an '@'.
 
-print('-' * 10, 'Task 10:', sep = '\n')
+print('-' * 10, 'Task 10: Email', sep='\n')
 
 
 class User:
@@ -330,7 +330,7 @@ u = User('1111аа')
 #
 # Add a just_domain method that removes all breadcrumb information from the object.
 
-print('-' * 10, 'Task 11:', sep = '\n')
+print('-' * 10, 'Task 11: Apply encapsulation in the URL class', sep='\n')
 
 example_url = 'https://www.udemy.com/python-full-course'
 
