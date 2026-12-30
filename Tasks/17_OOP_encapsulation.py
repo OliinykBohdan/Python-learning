@@ -11,7 +11,6 @@ print('-' * 10, 'Task 1: Private Attribute', sep='\n')
 
 
 class User:
-
     def __init__(self):
         self.__password = '1111'
 
@@ -62,7 +61,6 @@ print('-' * 10, 'Task 3: Setter Method (Validation)', sep='\n')
 
 
 class User:
-
     def __init__(self, password='111111'):
         self.__password = password
 
@@ -80,7 +78,9 @@ class User:
 user2 = User()
 
 print('You password:', user2.get_password())
+
 user2.set_password('1112888')
+
 print('You password:', user2.get_password())
 
 # Task 4: Protected Attribute
@@ -128,7 +128,6 @@ print('-' * 10, 'Task 5: Hide Balance (Bank Account)', sep='\n')
 
 
 class BankAccount:
-
     def __init__(self, balance=1000):
         self.__balance = balance
 
@@ -153,8 +152,10 @@ class BankAccount:
 User2 = BankAccount()
 
 print('You balance:', User2.get_balance())
+
 User2.deposit(300)
 User2.withdraw(100)
+
 print('You balance:', User2.get_balance())
 
 # Task 6: Read-Only Property
@@ -199,7 +200,6 @@ print('-' * 10, 'Task 7: Simple Encapsulation Practice', sep='\n')
 
 
 class Student:
-
     def __init__(self, grade):
         self.__grade = grade
 
@@ -216,6 +216,7 @@ class Student:
 st = Student('')
 
 st.set_grade(10)
+
 print('Grade:', st.get_grade())
 
 # Task 8: Simple @property
