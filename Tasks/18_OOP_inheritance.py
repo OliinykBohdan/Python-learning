@@ -11,7 +11,7 @@
 # create object
 # call speak()
 
-print('-' * 10, 'Task 1:', sep = '\n')
+print('-' * 10, 'Task 1: Basic Inheritance', sep='\n')
 
 
 class Animal:
@@ -44,7 +44,7 @@ pet.speak()
 #
 # Print both values
 
-print('-' * 10, 'Task 2:', sep = '\n')
+print('-' * 10, 'Task 2: Override Constructor', sep='\n')
 
 
 class Animal:
@@ -83,7 +83,7 @@ pet1.speak()
 # access brand
 # call drive()
 
-print('-' * 10, 'Task 3:', sep = '\n')
+print('-' * 10, 'Task 3: Add New Method in Child', sep='\n')
 
 
 class Vehicle:
@@ -114,7 +114,7 @@ c.drive()
 # call greet()
 # print name
 
-print('-' * 10, 'Task 4:', sep = '\n')
+print('-' * 10, 'Task 4: Reuse Parent Method', sep='\n')
 
 
 class Person:
@@ -146,7 +146,7 @@ print(p.name)
 # salary
 # bonus
 
-print('-' * 10, 'Task 5:', sep = '\n')
+print('-' * 10, 'Task 5: super() Practice', sep='\n')
 
 
 class Employee:
@@ -185,7 +185,7 @@ person.get_info()
 # has_fur
 # call bark()
 
-print('-' * 10, 'Task 6:', sep = '\n')
+print('-' * 10, 'Task 6: Multi-level Inheritance', sep='\n')
 
 
 class Animal:
@@ -227,7 +227,7 @@ d.bark()
 # - consider how to handle the different numbers of parameters in the two __init__ methods;
 # - define a volume method that returns the volume (length × width × height) for Rectangle3D instances.
 
-print('-' * 10, 'Task 7:', sep = '\n')
+print('-' * 10, 'Task 7: Inheritance with super()', sep='\n')
 
 
 class Rectangle2D:
