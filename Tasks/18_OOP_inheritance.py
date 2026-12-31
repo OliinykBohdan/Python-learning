@@ -56,7 +56,6 @@ class Animal:
 
 
 class Cat(Animal):
-
     def __init__(self, name, color):
         super().__init__(name)
         self.color = color
@@ -92,13 +91,14 @@ class Vehicle:
 
 
 class Car(Vehicle):
-
     def drive(self):
         print('Car is driving', self.brand)
 
 
 c = Car('Audi')
+
 print(c.brand)
+
 c.drive()
 
 # Task 4: Reuse Parent Method
@@ -129,6 +129,7 @@ class Student(Person):
 
 p = Student('Bohdan')
 p.greet()
+
 print(p.name)
 
 # Task 5: super() Practice
@@ -211,6 +212,7 @@ d = Dog('Rex')
 
 print('Name:', d.name)
 print('Has fur:', d.has_fur)
+
 d.bark()
 
 # Task 7: Inheritance with super()
