@@ -14,7 +14,7 @@ import math
 #
 # Create objects and call speak()
 
-print('-' * 10, 'Task 1:', sep = '\n')
+print('-' * 10, 'Task 1: Method Overriding (Basic)', sep='\n')
 
 
 class Animal:
@@ -54,7 +54,7 @@ pet2.speak()
 # Each class must implement its own area()
 # Print areas
 
-print('-' * 10, 'Task 2:', sep = '\n')
+print('-' * 10, 'Task 2: Same Method – Different Behavior', sep='\n')
 
 
 class Shape:
@@ -99,7 +99,7 @@ print(figure2.area())
 # Store objects in list
 # Loop and call speak()
 
-print('-' * 10, 'Task 3:', sep = '\n')
+print('-' * 10, 'Task 3: Loop Polymorphism', sep='\n')
 
 
 class Animal:
@@ -141,7 +141,7 @@ for creature in creatures:
 # Dog
 # Cat
 
-print('-' * 10, 'Task 4:', sep = '\n')
+print('-' * 10, 'Task 4: Function Polymorphism', sep='\n')
 
 
 class Dog:
@@ -179,7 +179,7 @@ make_sound(creature2)
 #
 # Call both using a single function
 
-print('-' * 10, 'Task 5:', sep = '\n')
+print('-' * 10, 'Task 5: Without Inheritance (Duck Typing)', sep='\n')
 
 
 class Car:
@@ -216,7 +216,7 @@ movement(bird)
 # call parent method
 # add: 'Writing code'
 
-print('-' * 10, 'Task 6:', sep = '\n')
+print('-' * 10, 'Task 6: Override + super()', sep='\n')
 
 
 class Employee:
@@ -252,7 +252,7 @@ person.work()
 # def process_payment(payment):
 #     payment.pay()
 
-print('-' * 10, 'Task 7:', sep = '\n')
+print('-' * 10, 'Task 7: Real-life Polymorphism', sep='\n')
 
 
 class Payment:
@@ -292,7 +292,7 @@ process_payment(CashPayment())
 # Return all sounds as list:
 # ['Woof', 'Meow']
 
-print('-' * 10, 'Task 8:', sep = '\n')
+print('-' * 10, 'Task 8: Return Values', sep='\n')
 
 
 class Animal:
@@ -342,7 +342,7 @@ print(sounds)
 # Meow - walk
 # Tweet - fly
 
-print('-' * 10, 'Task 9:', sep = '\n')
+print('-' * 10, 'Task 9: Mini Challenge', sep='\n')
 
 
 class Animal:
