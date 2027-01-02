@@ -1,3 +1,5 @@
+import math
+
 # Task 1: Method Overriding (Basic)
 #
 # Description:
@@ -14,17 +16,21 @@
 
 print('-' * 10, 'Task 1:', sep = '\n')
 
+
 class Animal:
     def speak(self):
         print('Some sound')
+
 
 class Dog(Animal):
     def speak(self):
         print('Woof')
 
+
 class Cat(Animal):
     def speak(self):
         print('Meow')
+
 
 pet1 = Dog()
 pet2 = Cat()
@@ -50,11 +56,11 @@ pet2.speak()
 
 print('-' * 10, 'Task 2:', sep = '\n')
 
-import math
 
 class Shape:
     def area(self):
         pass
+
 
 class Rectangle(Shape):
     def __init__(self, width, height):
@@ -64,12 +70,14 @@ class Rectangle(Shape):
     def area(self):
         return self.width * self.height
 
+
 class Circle(Shape):
     def __init__(self, radius):
         self.radius = radius
 
     def area(self):
         return math.pi * self.radius ** 2
+
 
 figure1 = Rectangle(5, 8)
 figure2 = Circle(8)
@@ -93,21 +101,26 @@ print(figure2.area())
 
 print('-' * 10, 'Task 3:', sep = '\n')
 
+
 class Animal:
     def speak(self):
         print('Some sound')
+
 
 class Dog(Animal):
     def speak(self):
         print('Woof')
 
+
 class Cat(Animal):
     def speak(self):
         print('Meow')
 
+
 class Cow(Animal):
     def speak(self):
         print('Myy')
+
 
 creatures = [Dog(), Cat(), Cow()]
 
@@ -130,16 +143,20 @@ for creature in creatures:
 
 print('-' * 10, 'Task 4:', sep = '\n')
 
+
 class Dog:
     def speak(self):
         print('Woof')
+
 
 class Cat:
     def speak(self):
         print('Meow')
 
+
 def make_sound(animal):
     animal.speak()
+
 
 creature1 = Dog()
 creature2 = Cat()
@@ -164,16 +181,20 @@ make_sound(creature2)
 
 print('-' * 10, 'Task 5:', sep = '\n')
 
+
 class Car:
     def move(self):
         print('Driving')
+
 
 class Bird:
     def move(self):
         print('Flying')
 
+
 def movement(unit):
     unit.move()
+
 
 car = Car()
 bird = Bird()
@@ -197,14 +218,17 @@ movement(bird)
 
 print('-' * 10, 'Task 6:', sep = '\n')
 
+
 class Employee:
     def work(self):
         print('Working')
+
 
 class Developer(Employee):
     def work(self):
         super().work()
         print('Writing code')
+
 
 person = Developer()
 
@@ -230,20 +254,25 @@ person.work()
 
 print('-' * 10, 'Task 7:', sep = '\n')
 
+
 class Payment:
     def pay(self):
         pass
+
 
 class CardPayment(Payment):
     def pay(self):
         print('Paid with card')
 
+
 class CashPayment(Payment):
     def pay(self):
         print('Paid with cash')
 
+
 def process_payment(payment):
     payment.pay()
+
 
 process_payment(CardPayment())
 process_payment(CashPayment())
@@ -265,17 +294,21 @@ process_payment(CashPayment())
 
 print('-' * 10, 'Task 8:', sep = '\n')
 
+
 class Animal:
     def speak(self):
         return 'Some sound'
+
 
 class Dog(Animal):
     def speak(self):
         return 'Woof'
 
+
 class Cat(Animal):
     def speak(self):
         return 'Meow'
+
 
 animals = [Dog(), Cat()]
 
@@ -311,12 +344,14 @@ print(sounds)
 
 print('-' * 10, 'Task 9:', sep = '\n')
 
+
 class Animal:
     def speak(self):
         return 'Some sound'
 
     def move(self):
         return 'Some move'
+
 
 class Dog(Animal):
     def speak(self):
@@ -325,6 +360,7 @@ class Dog(Animal):
     def move(self):
         return 'run'
 
+
 class Cat(Animal):
     def speak(self):
         return 'Meow'
@@ -332,12 +368,14 @@ class Cat(Animal):
     def move(self):
         return 'walk'
 
+
 class Bird(Animal):
     def speak(self):
         return 'Tweet'
 
     def move(self):
         return 'fly'
+
 
 animals = [Dog(), Cat(), Bird()]
 
